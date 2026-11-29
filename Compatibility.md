@@ -1,0 +1,73 @@
+# Compatibility
+
+Ancient Warfare 2: Reforged needs only Minecraft 1.21.1 and NeoForge 21.1. Every mod below is optional.
+
+## Teams: vanilla scoreboard teams
+
+- Players on the same vanilla scoreboard team count as teammates. They can open and command each other's NPCs and blocks.
+- Set them up with the vanilla `/team` commands.
+
+## FTB Teams (new, untested)
+
+- Members of the same FTB Teams party count as teammates. They don't attack each other's NPCs, can command them, and can use each other's armoury and port.
+- Two parties that have both added each other as allies are friends: their NPCs leave each other alone.
+- **This is new and hasn't been tried by real players in a multiplayer world yet.** If something about parties or allies doesn't work as described, please report it: https://github.com/Mahd-Labs/AncientWarfare2-Reforged/issues
+
+## Applied Energistics 2 and Refined Storage 2
+
+- Put a storage bus (AE2) or an external storage (Refined Storage 2) on a **Warehouse Network Link**. Your terminal or grid then shows the warehouse's stock with true counts.
+- Use one link per network, and don't also export from that network back into the same warehouse.
+- See [[Warehouse Port and Network Link|Warehouse-Port-and-Network-Link]].
+
+## Pipes and hoppers (any mod)
+
+- The **Warehouse Port** lets pipes and hoppers move items in and out of the warehouse. Pipes see 54 slots: one stack of each kind, and up to 9 slots for a kind that doesn't stack (one item each).
+- Worksites expose their slots to hoppers and pipes through their **Sides** tab. They don't push items out by themselves.
+
+## Epic Fight
+
+- With Epic Fight installed, NPCs that fight in melee (your soldiers, commanders and medics, and faction soldiers and leaders) can use Epic Fight's combat animations. Archers, mounted NPCs and non-combat NPCs are not changed.
+- It is **off by default**. Turn on `npc_combat_animations` in `config/ancientwarfare-epicfight-server.toml` (or in a per-world copy in the world's `serverconfig/` folder).
+- Epic Fight is not bundled, and nothing changes without it.
+
+## JEI
+
+- With JEI installed, the mod's recipes show in JEI, including those of the engineering station, auto crafting and the warehouse crafting table, with the "+" recipe transfer into them.
+
+## Jade, WTHIT and similar
+
+- There is no Jade or WTHIT plugin. The mod has its own [[look-at panel|Commanding-NPCs]] for your NPCs and worksites.
+
+## Farm mods
+
+- Farms recognise other mods' crops, seeds and saplings through their tags (`minecraft:crops`, `minecraft:saplings`, `c:seeds`, `minecraft:villager_plantable_seeds`).
+- **Fruit picked by right-click** (for example Pam's HarvestCraft 2 trees, Mama's Herbs and Harvest fruit leaves, Farmer's Delight tomatoes) is picked by the fruit farm.
+  - Fruit that nobody listed is found automatically: any bone-mealable block with a whole-number "age" at its maximum. Server owners can switch that off (`fruit_farm_auto_detect_right_click`).
+  - Pack makers can add blocks with the block tag `ancientwarfare:fruit_farm/right_click`, and exclude them with `ancientwarfare:fruit_farm/never_right_click`.
+- **Farmer's Delight:** the crop farm has no special handling for it. It is not made to harvest tomato vines (put a fruit farm over them) or to plant rice into water.
+
+## When another mod's code fails
+
+- Another mod's crop, block, animal or loot can't crash a worksite or an NPC. The worksite skips it for a while and its status line says "Skipping <name>". See [[Worksites|Worksites]].
+- The same protection covers siege shots that break blocks, mod beds without the vanilla bed properties, and mod food with unusual food code.
+- The server log gets one line per kind, worded for that mod's bug tracker.
+
+## Land claims and protection mods
+
+- When a claim refuses a worksite's block change, the worksite says "Blocked, maybe a land claim". Claim the area for the worksite's owner, or move the work area.
+
+## Other mods with fixes
+
+- **LambDynamicLights:** a client crash is fixed. Faction NPC ids now use underscores instead of dots. The 1.0 ids with dots (for example `ancientwarfare:faction.soldier.elite`) still work in worlds, spawners, configs and commands such as `/summon`; the 1.12 `ancientwarfarenpc:` ids are refused in commands.
+- **Inventory Profiles Next:** its sort key and buttons no longer move your items into an NPC's equipment or a worksite's slots. On this mod's screens it sorts only your own inventory, and its buttons sit beside the window.
+  - This works through a hints file the mod writes into Inventory Profiles Next's config folder (`integrationHints/ancientwarfare.json`). If you edit that file, it is left as it is.
+- **Mods that boost mob health** (for example by +150 %) no longer make your NPCs' max health grow with every restart.
+- **Skin packs** can contain slim (Alex-style) skins.
+
+## Resource packs
+
+- Every screen of the mod can be restyled. Its textures are GUI sprites under `assets/ancientwarfare/textures/gui/sprites/`, with nine-slice scaling.
+- Buttons, checkboxes, text fields and slots use vanilla's own sprites, so the High Contrast pack and dark GUI packs change them too.
+
+---
+Back to [[Home]]
