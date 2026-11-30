@@ -44,7 +44,7 @@ Ancient Warfare 2: Reforged needs only Minecraft 1.21.1 and NeoForge 21.1. Every
 - **Fruit picked by right-click** (for example Pam's HarvestCraft 2 trees, Mama's Herbs and Harvest fruit leaves, Farmer's Delight tomatoes) is picked by the fruit farm.
   - Fruit that nobody listed is found automatically: any bone-mealable block with a whole-number "age" at its maximum. Server owners can switch that off (`fruit_farm_auto_detect_right_click`).
   - Pack makers can add blocks with the block tag `ancientwarfare:fruit_farm/right_click`, and exclude them with `ancientwarfare:fruit_farm/never_right_click`.
-- **Farmer's Delight:** the crop farm has no special handling for it. It is not made to harvest tomato vines (put a fruit farm over them) or to plant rice into water.
+- **Farmer's Delight:** the crop farm harvests tomato vines by breaking and replanting them (a fruit farm picks them and keeps the vine), and plants and harvests rice in water.
 
 ## When another mod's code fails
 

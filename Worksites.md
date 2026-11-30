@@ -106,7 +106,7 @@ Put one cobblestone, dirt or gravel in a **Throw away** slot (there are 5), and 
 
 - Farms recognise other mods' crops, seeds and saplings through their tags.
 - The fruit farm picks fruit that other mods hand out on right-click, for example Pam's HarvestCraft 2 trees, Mama's Herbs and Harvest fruit leaves and Farmer's Delight tomatoes. See [[Compatibility]].
-- The crop farm has no special handling for Farmer's Delight: it is not made to harvest tomato vines (use a fruit farm over them) or to plant rice into water.
+- The crop farm harvests Farmer's Delight tomato vines by breaking and replanting them (a fruit farm picks them and keeps the vine), and plants and harvests rice in water.
 
 ---
 Back to [[Home]]

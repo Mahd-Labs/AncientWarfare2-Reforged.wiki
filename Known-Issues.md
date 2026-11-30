@@ -13,7 +13,7 @@
 ## Known issues in the beta
 
 - **Numbers aren't balanced yet:** tier bonuses, level caps, promotion timing and arrow rates are first values, all in the config.
-- **Farmer's Delight:** the crop farm has no special handling for it. It is not made to harvest tomato vines (put a fruit farm over them instead) or to plant rice into water.
+- **Farmer's Delight:** the crop farm harvests tomato vines by breaking and replanting them. To pick tomatoes and keep the vine, put a fruit farm over them instead.
 - **Other mods' fruit:** right-click picking is new and finds fruit by itself. Some mods' fruit may still be missed; tell us which.
 - **The quarry's throw-away slots** match exact items only. Matching by kind (for example "all stone") comes later.
 - **The worksite's Workers tab** lists only workers in loaded chunks.
