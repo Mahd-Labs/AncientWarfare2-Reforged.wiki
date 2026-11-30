@@ -29,7 +29,8 @@ Gold marks on the block show In, red marks show Out, on every side.
 
 - One stack of each kind, in at most **54 slots**. The bottom line says "Shows 3 of 3 kinds".
 - Items that don't stack show one slot per item, up to 9 of a kind.
-- The port's own hints warn: an In port on a high-priority storage bus takes everything that network stores (use the filter, or a low priority), and an import bus on an Out port can lose items when its network is full.
+- An In port on a high-priority storage bus (Applied Energistics 2) gets everything the network takes in. Items already stored elsewhere stay where they are. Use the filter, or a low priority.
+- An import bus on an Out port takes only what its network can hold. When the network is full it stops, and nothing is lost.
 - For AE2 or Refined Storage 2, use a Network Link instead.
 
 ## Warehouse Network Link
