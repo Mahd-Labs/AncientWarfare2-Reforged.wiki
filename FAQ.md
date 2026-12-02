@@ -9,16 +9,16 @@ No. In 2.0 every NPC arrives empty-handed. Give it its weapon or tool on its scr
 Look at it (up to 8 blocks away) and read the [[look-at panel|Commanding-NPCs]]:
 - **"Idle: no tool in hand":** give it the tool of its class.
 - **"Idle: no worksite in range":** place a worksite of its job within its town hall's range, or send it to one with the baton or a Work Pointer.
-- **"Idle at …: …":** the worksite has a problem; the reason follows.
+- **"Idle at …: …":** the worksite has a problem, and the reason follows.
 - **"Hungry: no food":** fill the town hall's food stock or its upkeep chest.
-- **"Waiting: …":** it is waiting before it tries again; see [[Commanding NPCs|Commanding-NPCs]].
+- **"Waiting: …":** it is waiting before it tries again. See [[Commanding NPCs|Commanding-NPCs]].
 
 ### My farm does nothing.
 
 Open it and read the status line at the bottom, or look at the block. Each status and its fix is listed under [[Worksites|Worksites]]. The most common ones:
-- "Waiting for a worker": no worker at it and no generator;
-- "Nothing to plant": no seeds;
-- "Output full";
+- "Waiting for a worker": no worker at it and no generator,
+- "Nothing to plant": no seeds,
+- "Output full",
 - "Blocked, maybe a land claim".
 
 ### Where is research? How do I unlock things?
@@ -31,19 +31,19 @@ Siege weapons, their parts and most of their ammunition still use the **engineer
 
 ### How do I promote an NPC?
 
-Level it to 10, open its screen and press **Promote**. Only its owner can. It keeps its earned levels as a bonus. See [[NPCs|NPCs]].
+Level it to 10, open its screen and press **Promote**. Only its owner can, and it costs XP levels (and items for tier 3). It keeps its earned levels as a bonus. See [[NPCs|NPCs]].
 
 ### My archers shoot slowly.
 
-Without real arrows an archer shoots a free arrow every 2.5 seconds; with arrows, every 1.75 seconds. Put arrows in its off hand, or let an armoury fill its quiver.
+Without real arrows an archer shoots a free arrow every 2.5 seconds. With arrows, every 1.75 seconds. Put arrows in its off hand, or let an armoury fill its quiver.
 
 ### The armoury doesn't arm an NPC.
 
 Open the armoury's **Served** tab and hover the NPC's row. Common reasons:
-- "None in the warehouse";
-- "It can't walk to the armoury";
-- "Armoury is off in its screen";
-- "not served": its tier is below the armoury's lowest tier, or its group's Hand out is off;
+- "None in the warehouse",
+- "It can't walk to the armoury",
+- "Armoury is off in its screen",
+- "not served": its tier is below the armoury's lowest tier, or its group's Hand out is off,
 - "Old worker: give it a tool first".
 
 ### Can I get the old light screens back?
@@ -65,6 +65,29 @@ Place a **Warehouse Network Link** in the warehouse's area, and put a storage bu
 ### Can I go back to 1.0.1 after trying the beta?
 
 Not without losses. If you open a beta world in 1.0.1, it deletes every faction NPC (the horses of mounted ones stay, riderless), and your own NPCs load but lose their tier and kept levels. Keep a backup from before the update. See [[Updating from 1.0.x|Updating-from-1.0]].
+
+### Why can't I place another NPC?
+
+You are at your population cap (50 at the start). Conquer generated structures by claiming their protection flags to raise it. See [[Conquest]].
+
+### How do I get a Knight, Warband, Wizard or Sapper?
+
+Claim the faction capital that trains it (Empire, Norska, Nogg or Sarkonid), then use the **Recruit** tab on its capital hall. It costs items, not XP. Each one has an ability it uses in a fight. See [[Capital recruits|Capital-recruits]].
+
+### Why don't my NPCs attack creepers?
+
+Creepers, endermen, piglins and wardens are left off the hostile list on purpose. Your NPCs still fight one that hurts them or you. See [[Capital recruits|Capital-recruits]], "What your NPCs fight".
+
+### Why can't I place a town hall in a walled town?
+
+Walled faction towns are capitals. Until someone claims the town at its capital hall, nobody in survival can place a town hall or claim a flag there ("Claim this capital at its capital hall first."). After the claim, only the claimer's side can. See [[Conquest]].
+
+### Why won't my trader trade?
+
+- **It is hungry.** A trader trades with other players only while it has food, and a newly crafted one starts with none. Customers are told "This trader is hungry and won't trade until it is fed." Feed it at the route point where it takes its food.
+- **It is busy.** Only one player trades with it at a time. The others are told "This trader is busy with another player."
+- **You are its owner, on its team or a friend.** A right-click then opens its NPC screen. Use **Trades** there.
+- See [[Traders and Factions|Traders-and-Factions]].
 
 ### Where do I report a bug?
 

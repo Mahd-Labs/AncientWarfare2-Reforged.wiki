@@ -13,7 +13,7 @@ Siege weapons are stationary: you place one, load it and fire it, or let an NPC 
 
 Each comes in **five material levels**, and they fire **51 kinds of ammunition**: stone, iron, pebble, flame, explosive, napalm, cluster, canister and grape shot, ballista bolts, hwacha rockets and arrows.
 
-- **Crafting:** siege weapons and their parts are crafted in the **engineering station**. Most ammunition is too; a few simple kinds (for example 10 kg stone shot) also craft in the ordinary crafting table. No research is needed.
+- **Crafting:** siege weapons and their parts are crafted in the **engineering station**. Most ammunition is too. A few simple kinds (for example 10 kg stone shot) also craft in the ordinary crafting table. No research is needed.
   - **Engineering station recipe:** iron ingots down both sides, planks top middle, a crafting table in the centre, a chest bottom middle.
 
 ## The siege weapon screen
@@ -54,7 +54,7 @@ One screen with three tabs:
 ## World settings
 
 Server owners can choose, in `ancientwarfare-vehicle.toml`:
-- whether shots break blocks (`shots_destroys_blocks`) and start fires (`block_fires`);
+- whether shots break blocks (`shots_destroys_blocks`) and start fires (`block_fires`),
 - whether shots can hurt friendly NPCs and players (`allow_friendly_fire`, off by default).
 
 ---

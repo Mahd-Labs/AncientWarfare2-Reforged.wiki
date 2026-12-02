@@ -11,7 +11,7 @@ Every NPC is made from a spawner item. The recipe uses gold ingots, a [[food bun
 | Class | Class item | Its hand takes | What it does |
 |---|---|---|---|
 | Soldier | wooden sword | melee weapons | fights in close combat |
-| Archer | arrow | bows | shoots; see [Archers and arrows](#archers-and-arrows) |
+| Archer | arrow | bows | shoots. See [Archers and arrows](#archers-and-arrows) |
 | Medic | glass bottle | axes | heals hurt allies near it, and fights |
 | Commander | wooden command baton | command batons | every 2 seconds gives a short (1 second) Strength boost to the NPCs around it that its owner may command, except other commanders |
 
@@ -24,7 +24,7 @@ Every NPC is made from a spawner item. The recipe uses gold ingots, a [[food bun
 | Miner | wooden pickaxe | pickaxes | quarry |
 | Craftsman | wooden hammer | hammers | auto crafting, the warehouse, the structure builder, the hand-cranked generator |
 
-**Others** (2 gold; courier, priest and bard: gold in the left column, food bundle top right, item bottom right):
+**Others** (2 gold. Courier, priest and bard: gold in the left column, food bundle top right, item bottom right):
 
 | NPC | Item | What it does |
 |---|---|---|
@@ -46,6 +46,7 @@ Right-click your NPC to open its screen.
 - **Middle, next to the slots:** level, tier, experience and the **Promote** button.
 - **Right:** **Follow**, **Set home**, **Pointer** (workers), **Repack** (turns the NPC back into an item), and the **Armoury** switch.
   - Traders have **Trades**, bards have **Tunes**, and in creative mode there is a **Creative** button.
+- **Creative players and other players' NPCs:** in creative mode you can open any other player's NPC screen with a click, and promote that NPC for free. The other controls there are greyed and do nothing for you: no orders, no gear, no other screens of that NPC.
 - **Slots:** main hand, off hand, armour, and order slots for an upkeep, work, combat or routing order.
 - **Status line at the bottom:** health, home, and what it needs (for example "Needs a tool"). Hover anything for what it does.
 
@@ -67,7 +68,22 @@ NPCs start at **tier 1**.
   - The kept levels show as "(+10)" next to the level on its screen, and as "Lv 0/20 (+10 kept)" in the look-at panel.
 - Health, damage and work count kept and current levels together, and each tier multiplies them by a further 1.25.
 - A promoted NPC is never weaker than before, and it is healed to its new maximum health.
-- Promoting early keeps fewer levels; that is the only cost.
+- **Promotion costs** XP levels and items:
+
+| Promotion | Cost |
+|---|---|
+| tier 1 → 2 | 5 of your XP levels |
+| tier 2 → 3 | 10 of your XP levels and items: for the eight classes their tool or weapon and 2 gold ingots, for every other NPC 3 gold ingots |
+
+<img src="https://raw.githubusercontent.com/wiki/Mahd-Labs/AncientWarfare2-Reforged/img/npc_promote_cost.png" width="420" alt="Promote button with its cost">
+
+- The tier 3 item by class: soldier iron sword, archer bow, medic iron axe, commander iron command baton, farmer iron hoe, lumberjack iron axe, miner iron pickaxe, craftsman iron hammer. Every other NPC (courier, trader, priest, bard and the rest) pays 3 gold ingots and no tool.
+- The items come from your inventory first, then from the warehouse of an armoury that serves the NPC.
+- They must be undamaged, unenchanted and not renamed.
+- Nothing is taken unless all of it can be paid. The button's help line says what is missing.
+- Creative players promote for free. In survival only the owner can promote.
+- Promoting early keeps fewer levels.
+- Server owners can change all of it (`promotion_xp_levels`, `promotion_items_tier2`, `promotion_items_tier3`, `promotion_pay_from`, where 0 and empty mean free). See [[Configuration]].
 - The look-at panel shows "Promote ready" when the button can be used.
 - Tier 4 (magic and clockwork) is not in this beta. See [[Known Issues and What Is Not In Yet|Known-Issues]].
 
@@ -80,12 +96,19 @@ NPCs start at **tier 1**.
 - **With no arrows** it shoots a free arrow every 2.5 seconds, and the bow doesn't wear.
 - **Special arrows** (tipped, spectral, other mods' arrows) go in its **off hand**. They are fired first, at targets that don't have their effect yet.
 - An archer served by an armoury refills its quiver there once it is below half. See [[Warehouse Armoury|Warehouse-Armoury]].
-- **Stand ground** (on its screen): on, it shoots from its spot and never walks to a target; off, it walks closer to targets out of range or sight.
-- Archers shoot up to 60 blocks; mounted archers half that (`archer_attack_range`).
+- **Stand ground** (on its screen): on, it shoots from its spot and never walks to a target. Off, it walks closer to targets out of range or sight.
+- Archers shoot up to 60 blocks, mounted archers half that (`archer_attack_range`).
 
 ## Medics
 
-- A medic's healing grows with its level and tier, the way a soldier's damage does: 0.5 health per second at tier 1, level 0, and 0.75 at tier 1, level 10.
+- A medic heals **players and NPCs only**, unless its **Heals all** switch is on. The switch is on the medic's screen and is off by default, also for medics in existing worlds. With it on, the medic also heals animals, pets, villagers and golems.
+
+<img src="https://raw.githubusercontent.com/wiki/Mahd-Labs/AncientWarfare2-Reforged/img/npc_medic_heals_all.png" width="420" alt="Medic screen with the Heals all switch">
+
+- The command baton's **Heal** order makes the selected medics heal any target you aim at that they aren't hostile towards, whatever the switch says. See [[Commanding NPCs|Commanding-NPCs]].
+- **Reach by tier:** each tier above the first lets a medic heal its patient from 1 block farther away (tier 4: 3 blocks), if it can see the patient. It stops there and faces the patient.
+- **Amount by level:** a medic heals 0.5 x (1 + level x `npc_level_damage_multiplier`) health a second. The tier does not change the amount.
+- With `medic_heal_scales` off, a medic heals 0.5 a second from right next to its patient, as in the original mod. Faction priests always heal that way.
 - It treats the worst hurt first.
 - With a hurt ally in range it heals before it chases enemies. It still fights back when attacked, obeys attack orders, follows you, answers the alarm and eats first.
 - It picks enemies by itself only within 6 blocks, and goes back once it is 8 blocks from where it stood.

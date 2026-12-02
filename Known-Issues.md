@@ -14,12 +14,24 @@
 
 - **Numbers aren't balanced yet:** tier bonuses, level caps, promotion timing and arrow rates are first values, all in the config.
 - **Farmer's Delight:** the crop farm harvests tomato vines by breaking and replanting them. To pick tomatoes and keep the vine, put a fruit farm over them instead.
-- **Other mods' fruit:** right-click picking is new and finds fruit by itself. Some mods' fruit may still be missed; tell us which.
+- **Other mods' fruit:** right-click picking is new and finds fruit by itself. Some mods' fruit may still be missed. Tell us which.
 - **The quarry's throw-away slots** match exact items only. Matching by kind (for example "all stone") comes later.
 - **The worksite's Workers tab** lists only workers in loaded chunks.
 - **The Warehouse Port shows other mods at most 54 slots**, one stack of each kind. For AE2 or Refined Storage 2, use the Network Link.
 - **FTB Teams** support is new and untested with real players. See [[Compatibility]].
-- **Fleeing workers** don't outrun a monster that chases them; it will usually catch them. Guards and walls keep them alive.
+- **FTB Teams and conquest:** conquests count for every member of an FTB Teams party. It has not yet been tried in a game with FTB Teams installed.
+- **Versions must match:** a 2.0.0-beta.2 server refuses beta 1 and 1.0.x clients when they connect (and a 2.0.0-beta.2 client is refused by older servers). Client and server must run the same version.
+- **Town borders** at a very low render distance (4 chunks): seen from outside, the far half of a large box may not be drawn. At render distance 12 the whole box is drawn.
+- **NPCs tab:** an NPC in an unloaded chunk is shown where it was when its chunk unloaded, not where it is now, and only once it has unloaded after the update.
+  - **Find** has not been tried for an FTB Teams ally's NPCs, nor with shader packs.
+- **Recruits:**
+  - Recruits come with empty hands and no armour. Equip them like any soldier or archer.
+  - The warehouse that pays for a recruit is looked for only in the loaded parts of the capital.
+  - Ability cooldowns are not saved: a recruit that loads again starts with its ability ready.
+  - With `sapper_charge_fire` on, a fire from the satchel charge can spread like any fire, also into protected areas.
+  - With Ars Elemental, Envenom from a Wizard only puts Poison on again: its casts come too far apart for Venom. See [[Capital recruits|Capital-recruits]].
+- **`/awstructure reload`** loads every structure template again. In our tests on a server with 2 GB of memory and a player online, it ran out of memory. With 4 GB it finished. On a server with less than 4 GB, restart the server instead.
+- **Fleeing workers** don't outrun a monster that chases them. It will usually catch them. Guards and walls keep them alive.
 - **Screens** were checked mostly at GUI scales 2 and 3, in English and German. Tell us if anything overlaps or is cut off at your scale or in your language.
 - **German** texts are new and not yet read by a native speaker. Faction NPC names and some admin screens are still in English.
 
@@ -40,9 +52,9 @@
 
 Open an issue at https://github.com/Mahd-Labs/AncientWarfare2-Reforged/issues, not with the original authors. Please include:
 
-- what you did, what you expected and what happened;
-- which build, single player or server, new or existing world, and which other mods;
-- `logs/latest.log` (and `logs/debug.log` if you have it) from the side where it happened, and any file from `crash-reports/`;
+- what you did, what you expected and what happened,
+- which build, single player or server, new or existing world, and which other mods,
+- `logs/latest.log` (and `logs/debug.log` if you have it) from the side where it happened, and any file from `crash-reports/`,
 - a screenshot for anything visual, and the coordinates (F3) for a structure or town.
 
 For a worksite that skips something, paste its status line or the log line.

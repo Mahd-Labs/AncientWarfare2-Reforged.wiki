@@ -6,7 +6,7 @@ This page takes you from nothing to a first working farm. In 2.0 nothing needs r
 
 The town hall feeds and houses the NPCs in its reach. Place it where your town will be.
 
-- **Recipe:** stone bricks in the four corners, a chest in the centre, logs left and right of it and below it; the top middle stays empty.
+- **Recipe:** stone bricks in the four corners, a chest in the centre, logs left and right of it and below it. The top middle stays empty.
 - Its screen has a **Hall** tab (name, range and food stock) and a **Deaths** tab.
 - The range starts at the server's `town_hall_max_range` (100 by default), which is also the most it allows.
 - Put food into its food stock. Rotten flesh doesn't count.
@@ -17,7 +17,7 @@ More on the [[Town Hall and Beds|Town-Hall-and-Beds]] page.
 
 Every NPC spawner needs a food bundle.
 
-- **Recipe (shapeless):** any four foods; the same food twice is fine.
+- **Recipe (shapeless):** any four foods. The same food twice is fine.
 - Raw meat, raw fish and foods that can poison you don't count, nor does the ominous bottle.
 
 ## 3. Your first worker
@@ -40,10 +40,10 @@ Fighters cost two gold. See [[NPCs]] for every class.
 
 ## 4. Your first worksite: a crop farm
 
-- **Recipe:** planks across the top row; a wooden gear, an iron hoe and a wooden gear across the middle; plank, chest, plank across the bottom.
+- **Recipe:** planks across the top row. A wooden gear, an iron hoe and a wooden gear across the middle. Plank, chest, plank across the bottom.
 - **A wooden gear** is made from four sticks in the corners and one plank in the centre.
 - Place it, then put **seeds** in its Seeds slots. Bone meal is optional.
-- Its area starts at 5 x 4 blocks. Move and size it in the **Bounds** tab; size upgrades make it larger.
+- Its area starts at 5 x 4 blocks. Move and size it in the **Bounds** tab. Size upgrades make it larger.
 - A farmer with a hoe finds the farm by itself if it is within its town hall's range. You can also send it there with the command baton or a Work Pointer (see [[Commanding NPCs|Commanding-NPCs]]).
 - The farm needs energy to work. A worker at the block gives it energy, and so does power from a generator. Without either it says "Waiting for a worker".
 - Its harvest goes into its **Output** slots. Empty them yourself, with a hopper or with a courier. When they are full the farm stops and says "Output full".

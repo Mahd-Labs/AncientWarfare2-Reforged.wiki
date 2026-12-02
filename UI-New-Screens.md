@@ -30,14 +30,14 @@ These screens have no "before": 1.0.1 did not have them.
 <img src="https://raw.githubusercontent.com/wiki/Mahd-Labs/AncientWarfare2-Reforged/img/new_port.png" width="420" alt="Warehouse Port">
 
 - A new block that lets pipes and hoppers move items in and out of the warehouse.
-- Mode (In only, Out only, In and out) and an Allow / Block filter with nine slots; the footer says how many kinds it offers and that pipes see 54 stacks at most.
+- Mode (In only, Out only, In and out) and an Allow / Block filter with nine slots. The footer says how many kinds it offers and that pipes see 54 stacks at most.
 
 ## Network Link
 
 <img src="https://raw.githubusercontent.com/wiki/Mahd-Labs/AncientWarfare2-Reforged/img/new_network_link.png" width="420" alt="Network Link">
 
 - A new block for Applied Energistics 2 and Refined Storage 2: a storage bus on it sees the warehouse stock with true counts.
-- The same mode and filter as the port; without either mod, the footer says so and points to the port.
+- The same mode and filter as the port. Without either mod, the footer says so and points to the port.
 
 ## Worksite workers tab
 

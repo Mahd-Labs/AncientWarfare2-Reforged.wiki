@@ -16,14 +16,17 @@ You command NPCs in two ways. The **command baton** gives orders on the spot to 
 | Mode | What it does |
 |---|---|
 | Attack | sends the selected NPCs at what you aim at, or to attack around a block |
-| Move | sends them to the block you aim at; aimed at a creature, they guard it (aimed at a horse, they ride it; aimed at the horse it rides, it gets off) |
-| Set home / Clear home | makes the block you aim at their home; Clear home makes workers' town hall their home again, and fighters (or NPCs without a town hall) make the spot where they stand their home |
+| Heal | the selected medics heal what you aim at (any creature they aren't hostile towards), even with their Heals all switch off. Other selected NPCs are left out, and the preview says so |
+| Move | sends them to the block you aim at. Aimed at a creature, they guard it (aimed at a horse, they ride it, and aimed at the horse it rides, it gets off) |
+| Set home / Clear home | makes the block you aim at their home. Clear home makes workers' town hall their home again, and fighters (or NPCs without a town hall) make the spot where they stand their home |
 | Set upkeep / Clear upkeep | makes the block you aim at their food place, or forgets it |
 | Assign work / Clear work | sends the selected workers to the worksite you aim at, or takes them off it |
 | Follow me / Stop following | they follow you wherever you go, or stop |
 | Clear command | cancels their baton orders |
 
-- **An NPC can't guard itself.** A guard order aimed at one of the selected NPCs is refused for that NPC; the others guard it, and the chat says so.
+<img src="https://raw.githubusercontent.com/wiki/Mahd-Labs/AncientWarfare2-Reforged/img/wheel_heal.png" width="420" alt="Command wheel with the Heal mode">
+
+- **An NPC can't guard itself.** A guard order aimed at one of the selected NPCs is refused for that NPC. The others guard it, and the chat says so.
 - Clear home, Clear upkeep, Clear work, Follow me, Stop following and Clear command work without aiming at anything.
 
 ## The command wheel
@@ -32,7 +35,7 @@ You command NPCs in two ways. The **command baton** gives orders on the spot to 
 
 Press **H** with the baton in your main hand.
 
-- The wheel shows every baton command. The upper part holds the ones that act on what you aimed at; the lower part holds the ones that work anywhere.
+- The wheel shows every baton command. The upper part holds the ones that act on what you aimed at, and the lower part holds the ones that work anywhere.
 - It also lists the selected NPCs and what each is doing (working, guarding, asleep, fighting…).
 - The bottom line says exactly what a pick will do, for example "Move 3 selected to …".
 - **Every pick becomes the baton's mode,** so Z repeats it later at a new aim.
@@ -42,7 +45,7 @@ Press **H** with the baton in your main hand.
   - The choice is remembered.
 - **Hold H** and release over a command, or **tap H** and click one.
 - H again, the inventory key, right-click or Esc close the wheel without a change.
-- Change the key in Controls ("Command wheel (with the baton)"); a mouse button works too.
+- Change the key in Controls ("Command wheel (with the baton)"). A mouse button works too.
 
 ## Sending a worker to a worksite
 
@@ -84,7 +87,7 @@ Each order is a paper with a dye on a plank (dye on top, paper in the middle, pl
   - **First point with work:** goes to the first point in the list that has work.
   - **Wait full timer:** stays at each point for its time, then the next.
 - **Shift:** Day (works by day, sleeps at night) or Night.
-- **Time at point** (only for Wait full timer): ± 15 s per click, shift ± 1 minute, up to 60:00 by clicks; double-click to type a longer time.
+- **Time at point** (only for Wait full timer): ± 15 s per click, shift ± 1 minute, up to 60:00 by clicks. Double-click to type a longer time.
 - Rows move with ▲ ▼ and are removed with ✘.
 
 ### Upkeep order
@@ -101,8 +104,8 @@ Each order is a paper with a dye on a plank (dye on top, paper in the middle, pl
 ### Trade order
 
 Three tabs:
-- what the buyer pays and gets ("2 Emerald for 6 Bread": pay 2 emeralds, get 6 bread);
-- where it walks, in order, how long it waits and where it eats;
+- what the buyer pays and gets ("2 Emerald for 6 Bread": pay 2 emeralds, get 6 bread),
+- where it walks, in order, how long it waits and where it eats,
 - what it puts away and restocks.
 
 See [[Traders and Factions|Traders-and-Factions]].
@@ -134,7 +137,7 @@ Look at one of your NPCs or worksites, up to 8 blocks away, and a small panel sh
   - Sheltering from the rain
   - Hungry: no food
 - Also its food, its home ("Home: town hall", "set by you" or "where it was placed") and where it works.
-- For archers, "Arrows 64 / 64" (the quiver; special arrows in the off hand are not counted), or "Free arrows (slow)" when it has none.
+- For archers, "Arrows 64 / 64" (the quiver, not counting special arrows in the off hand), or "Free arrows (slow)" when it has none.
 - "Promote ready" when it can be promoted.
 
 **For a worksite:** its owner, its workers, its output ("Output 5/27"), its power, and what it is skipping, if anything.
@@ -145,7 +148,7 @@ When an NPC waits before trying something again, the panel says why and how many
 
 | Reason | Why | When it tries again |
 |---|---|---|
-| can't reach the armoury | it found no path to its armoury | after 10 s, then 30 s, 60 s, then every 2 minutes; NPCs stuck in the same spot take turns |
+| can't reach the armoury | it found no path to its armoury | after 10 s, then 30 s, 60 s, then every 2 minutes. NPCs stuck in the same spot take turns |
 | nothing in stock | the warehouse has nothing it lacks | lasts up to 1 minute, and ends as soon as the warehouse gets new gear |
 | can't reach <worksite> | it got no closer for 10 s to a worksite it picked itself (a worksite you assigned is never given up) | after 30 s, then 60 s, then every 2 minutes |
 | no bed it can reach | no free bed near its town hall that it can walk to | after 1 minute, then after 2 |

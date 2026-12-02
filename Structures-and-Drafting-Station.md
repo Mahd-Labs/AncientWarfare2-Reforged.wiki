@@ -5,16 +5,16 @@ The mod comes with a large pack of structure templates: faction towns, villages,
 ## In your world
 
 - Structures and towns are generated as new chunks are made.
-- Many faction structures have a protection flag that you claim to conquer them; see [[Traders and Factions|Traders-and-Factions]].
+- Many faction structures have a protection flag that you claim to conquer them. See [[Traders and Factions|Traders-and-Factions]].
 - Server owners can turn generation off or change how often it happens (see [[Configuration]]):
-  - `enable_world_generation`, `enable_structure_generation`, `enable_town_generation`;
-  - `random_generation_chance`, `town_generation_chance`, `town_min_distance`;
+  - `enable_world_generation`, `enable_structure_generation`, `enable_town_generation`,
+  - `random_generation_chance`, `town_generation_chance`, `town_min_distance`,
   - `spawn_protection_radius`: no random structures this close to the world spawn.
 - Large structures are placed over several ticks, so the server doesn't freeze while one is built.
 
 ## Building a structure in survival: the Drafting Station
 
-The item is called **Drafting Bench**; its screen is titled Drafting Station.
+The item is called **Drafting Bench**, and its screen is titled Drafting Station.
 
 
 - **Recipe:** paper top middle, a crafting table in the centre, stone bottom middle, planks in the side columns.
@@ -31,7 +31,7 @@ The item is called **Drafting Bench**; its screen is titled Drafting Station.
 - **Structure Builder** (item): pick any structure and place it at once, with a preview while you aim.
 - **WorldGen Structure Builder** and **Instant Town Building Tool**: place a structure or town the way world generation would.
 - **Structure Scanner** (item and block): scan your own build into a template.
-  - Press **Z** on two corners, then **Z** a third time to set the front and offset; then right-click in the air (within 10 blocks of that third point) to open its settings: name, where it may generate (ground, underground, sky, water…), biomes, dimensions and needed mods.
+  - Press **Z** on two corners, then **Z** a third time to set the front and offset. Then right-click in the air (within 10 blocks of that third point) to open its settings: name, where it may generate (ground, underground, sky, water…), biomes, dimensions and needed mods.
   - Templates you scan are saved to `config/ancientwarfare/structures/export/`, or straight into `included/` when the scanner is set to include them.
 - **Advanced spawners**, the **loot chest placer**, **sound blocks**, **gates** and decoration blocks (fire pits, totem poles, coffins, banners) for your builds.
 

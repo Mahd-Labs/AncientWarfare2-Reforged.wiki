@@ -10,8 +10,8 @@ The warehouse is a storage network. A **control block** has a work area, and the
 | Small Warehouse Storage | a chest in the centre, planks in the four corners | holds 576 items |
 | Medium Warehouse Storage | as small, with iron ingots top and bottom middle | holds 1152 items |
 | Large Warehouse Storage | as small, with iron ingots on all four sides of the chest | holds 1728 items |
-| Warehouse Interface | paper, then a chest, in the middle column; planks around them | keeps chosen items stocked from the warehouse, for pipes and couriers |
-| Warehouse Crafting Table | paper, a crafting table and an iron ingot in the middle column; planks at the sides | crafts from the warehouse's stock |
+| Warehouse Interface | paper, then a chest, in the middle column, and planks around them | keeps chosen items stocked from the warehouse, for pipes and couriers |
+| Warehouse Crafting Table | paper, a crafting table and an iron ingot in the middle column, and planks at the sides | crafts from the warehouse's stock |
 | Warehouse Stock Viewer | paper above an oak sign | shows how many of up to 4 items are stored |
 | Warehouse Stock Linker | a routing order, paper and an oak sign, in a column | gives a redstone signal by stock levels |
 
@@ -48,7 +48,7 @@ Type into the search box:
 ## Storage blocks
 
 - **Contents:** what this block holds.
-- **Filters:** the items this block takes. Up to 10. With filters it takes only those items, and they go there before other blocks; with none, it takes any item.
+- **Filters:** the items this block takes. Up to 10. With filters it takes only those items, and they go there before other blocks. With none, it takes any item.
   - "+ Filter", then click with an item to set it.
 
 ## Warehouse Interface

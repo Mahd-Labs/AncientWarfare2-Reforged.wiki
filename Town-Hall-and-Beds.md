@@ -2,7 +2,7 @@
 
 The town hall feeds and houses the NPCs in its reach, and it records the deaths of its NPCs so a priest can raise them.
 
-- **Recipe:** stone bricks in the four corners, a chest in the centre, logs left and right of it and below it; the top middle stays empty.
+- **Recipe:** stone bricks in the four corners, a chest in the centre, logs left and right of it and below it. The top middle stays empty.
 
 ## The Hall tab
 
@@ -11,9 +11,22 @@ The town hall feeds and houses the NPCs in its reach, and it records the deaths 
 - **Name:** a name for this town hall.
 - **Range:** NPCs within this many blocks eat and sleep here. It starts at 100.
   - Steps: ± 1, shift ± 8, ctrl to 1 or the maximum.
-  - The server's `town_hall_max_range` (100 by default) is the most it allows, and the screen says so.
+  - **Reach:** how far a hall's range can be set grows with your conquests, from 100 up to 300. The help line on the range says where you stand. See [[Conquest]].
 - **Food stock:** food for the NPCs that eat here. Rotten flesh doesn't count.
+- The Hall tab also shows the owner's conquests and NPCs against the population cap.
+- **Borders:** the map tile to the right of the name draws your halls' ranges in the world. See [[Conquest]].
 - Changes are saved when the screen closes.
+
+## The Scout, NPCs and Recruit tabs
+
+- **Scout tab:** lists unclaimed structures near the hall. See [[Conquest]].
+- **NPCs tab:** lists the NPCs of this hall that are loaded and that you may command, grouped by job and nearest first, with each one's distance and direction from the hall. **Find** outlines that NPC for you alone for 90 seconds, through walls. Only one NPC is outlined at a time. Press Find again to restart the 90 seconds. An NPC far from you is outlined as soon as you come close enough to see it.
+  - NPCs in unloaded chunks are listed after the loaded ones as "last seen … m <direction>": where the NPC was when its chunk unloaded. They have no Find button. Only the NPC's owner and the owner's teammates see these rows. Friends do not. An NPC appears this way once it has unloaded after the update.
+- **Recruit tab:** a claimed capital hall whose town trains a unit has a fifth tab, where the holder's team buys recruit spawner items with items. See [[Capital recruits|Capital-recruits]].
+
+## Capital halls
+
+- Each walled faction town has a **capital hall**, a town hall for the whole town. Claim it at the hall once the town is clear. Until then nobody in survival can place a town hall in that town. See [[Conquest]].
 
 ## The Deaths tab
 
@@ -42,7 +55,7 @@ Each NPC has a home. It goes home at night and when in danger.
 
 ## Night, rain and danger
 
-- Workers on a day shift work by day and sleep at night; a night shift does the opposite (set in the work order).
+- Workers on a day shift work by day and sleep at night, and a night shift does the opposite (set in the work order).
 - In rain, workers with a roof over their heads keep working. Others look for cover near their work before going home.
 - Couriers ignore rain.
 - Couriers and other non-fighters run from danger:

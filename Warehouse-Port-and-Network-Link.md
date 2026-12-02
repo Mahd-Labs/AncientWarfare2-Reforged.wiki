@@ -1,6 +1,6 @@
 # Warehouse Port and Network Link
 
-Two blocks connect a [[Warehouse]] to the outside. The **Warehouse Port** is for pipes and hoppers. The **Warehouse Network Link** is for Applied Energistics 2 and Refined Storage 2. Both go **inside a warehouse's work area**; outside one they say "Not linked: place it in a warehouse".
+Two blocks connect a [[Warehouse]] to the outside. The **Warehouse Port** is for pipes and hoppers. The **Warehouse Network Link** is for Applied Energistics 2 and Refined Storage 2. Both go **inside a warehouse's work area**. Outside one they say "Not linked: place it in a warehouse".
 
 Only the owner's team can change their settings.
 
@@ -14,8 +14,8 @@ Only the owner's team can change their settings.
 
 | Mode | What pipes and hoppers can do |
 |---|---|
-| **Out only** (the default) | take items out of the warehouse; no worker energy needed |
-| **In only** | put items in; it can't empty the warehouse |
+| **Out only** (the default) | take items out of the warehouse, no worker energy needed |
+| **In only** | put items in. It can't empty the warehouse |
 | **In and out** | both |
 
 Gold marks on the block show In, red marks show Out, on every side.
@@ -37,10 +37,10 @@ Gold marks on the block show In, red marks show Out, on every side.
 
 <img src="https://raw.githubusercontent.com/wiki/Mahd-Labs/AncientWarfare2-Reforged/img/new_network_link.png" width="420" alt="Warehouse Network Link">
 
-- **Recipe:** paper top middle; redstone, a hopper and redstone across the middle; planks in the other squares.
+- **Recipe:** paper top middle. Redstone, a hopper and redstone across the middle. Planks in the other squares.
 - Put a **storage bus** (Applied Energistics 2) or an **external storage** (Refined Storage 2) on it. Your terminal or grid then shows the warehouse's whole stock with **true counts**. The bottom line says "Shows 40 kinds, true counts".
 - It has the port's modes (Out only by default) and filter:
-  - **Out:** the network takes items out here; it can't put anything in.
+  - **Out:** the network takes items out here. It can't put anything in.
   - **In:** the network puts items in here. This makes the warehouse's interfaces strict.
   - **In and out:** both.
 - Anyone on the network can take items. Only the owner's team can change the link.

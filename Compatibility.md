@@ -30,6 +30,12 @@ Ancient Warfare 2: Reforged needs only Minecraft 1.21.1 and NeoForge 21.1. Every
 - It is **off by default**. Turn on `npc_combat_animations` in `config/ancientwarfare-epicfight-server.toml` (or in a per-world copy in the world's `serverconfig/` folder).
 - Epic Fight is not bundled, and nothing changes without it.
 
+## Ars Nouveau and Ars Elemental
+
+- With Ars Nouveau installed, the Wizard recruit casts Ars spells instead of throwing Hex, with no mana. Only 18 Ars Nouveau glyphs are allowed.
+- With the add-on Ars Elemental installed as well, its Spark and Envenom glyphs are allowed too. Its other glyphs stay refused.
+- Neither mod is needed, and nothing changes without them. See [[Capital recruits|Capital-recruits]], "The Wizard with Ars Nouveau".
+
 ## JEI
 
 - With JEI installed, the mod's recipes show in JEI, including those of the engineering station, auto crafting and the warehouse crafting table, with the "+" recipe transfer into them.
@@ -44,7 +50,7 @@ Ancient Warfare 2: Reforged needs only Minecraft 1.21.1 and NeoForge 21.1. Every
 - **Fruit picked by right-click** (for example Pam's HarvestCraft 2 trees, Mama's Herbs and Harvest fruit leaves, Farmer's Delight tomatoes) is picked by the fruit farm.
   - Fruit that nobody listed is found automatically: any bone-mealable block with a whole-number "age" at its maximum. Server owners can switch that off (`fruit_farm_auto_detect_right_click`).
   - Pack makers can add blocks with the block tag `ancientwarfare:fruit_farm/right_click`, and exclude them with `ancientwarfare:fruit_farm/never_right_click`.
-- **Farmer's Delight:** the crop farm harvests tomato vines by breaking and replanting them (a fruit farm picks them and keeps the vine), and plants and harvests rice in water.
+- **Farmer's Delight:** the crop farm harvests tomato vines by breaking and replanting them (a fruit farm picks them and keeps the vine), and plants and harvests rice in water. Rice and its panicle (the top part) are harvested as one plant: the panicle's drops go into the farm, with the farm's fortune, instead of falling beside the plot.
 
 ## When another mod's code fails
 
@@ -58,11 +64,21 @@ Ancient Warfare 2: Reforged needs only Minecraft 1.21.1 and NeoForge 21.1. Every
 
 ## Other mods with fixes
 
-- **LambDynamicLights:** a client crash is fixed. Faction NPC ids now use underscores instead of dots. The 1.0 ids with dots (for example `ancientwarfare:faction.soldier.elite`) still work in worlds, spawners, configs and commands such as `/summon`; the 1.12 `ancientwarfarenpc:` ids are refused in commands.
+- **LambDynamicLights:** a client crash is fixed. Faction NPC ids now use underscores instead of dots. The 1.0 ids with dots (for example `ancientwarfare:faction.soldier.elite`) still work in worlds, spawners, configs and commands such as `/summon`. The 1.12 `ancientwarfarenpc:` ids are refused in commands.
 - **Inventory Profiles Next:** its sort key and buttons no longer move your items into an NPC's equipment or a worksite's slots. On this mod's screens it sorts only your own inventory, and its buttons sit beside the window.
   - This works through a hints file the mod writes into Inventory Profiles Next's config folder (`integrationHints/ancientwarfare.json`). If you edit that file, it is left as it is.
 - **Mods that boost mob health** (for example by +150 %) no longer make your NPCs' max health grow with every restart.
 - **Skin packs** can contain slim (Alex-style) skins.
+
+## Known interactions
+
+### ServerCore
+
+ServerCore's activation range lets an entity with no player within 16 blocks tick only once a second. NPCs, siege vehicles and their missiles would then walk, work, aim and fly 20 times slower out of sight.
+- From 2.0.0-beta.2 on they opt out by themselves: each carries ServerCore's own `exclude_ear` tag when it is created or loaded, also in existing worlds. The core setting `servercore_full_ticks` (on by default) switches this off.
+- On older versions (1.0.x, 2.0.0-beta.1), add our entity ids by hand under `activation-range: excluded-entity-types:` in `config/servercore/config.yml`: the NPC types (`ancientwarfare:aw_npc_worker`, `aw_npc_combat`, `aw_npc_courier`, `aw_npc_trader`, `aw_npc_priest`, `aw_npc_bard`, `aw_npc_siege_engineer` and the `faction_*` types), `ancientwarfare:vehicle` and `ancientwarfare:missile`.
+- **Use only ids your installed version has.** One unknown id makes ServerCore ignore its whole config file and run on its defaults. `ancientwarfare:satchel_charge` exists only from 2.0.0-beta.2 on.
+- After changing the list, restart the server (or reload the chunks): entities already loaded keep their old state.
 
 ## Resource packs
 

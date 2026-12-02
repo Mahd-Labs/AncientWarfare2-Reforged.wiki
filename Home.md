@@ -4,7 +4,7 @@ Ancient Warfare 2: Reforged is an unofficial port of Ancient Warfare 2 (version 
 
 With it you build a town that works for you. NPC workers run farms, quarries and workshops, couriers carry goods between them, and soldiers and archers guard them. You can also explore faction towns and structures, build them from templates, and fight with stationary siege weapons.
 
-This wiki describes the **2.0 beta** ([2.0.0-beta.1 release page](https://github.com/Mahd-Labs/AncientWarfare2-Reforged/releases/tag/v2.0.0-beta.1)). Version 1.0.1 stays the stable, recommended file.
+This wiki describes the **2.0 beta**, now 2.0.0-beta.2, released 2026-12-02 ([2.0.0-beta.2 release page](https://github.com/Mahd-Labs/AncientWarfare2-Reforged/releases/tag/v2.0.0-beta.2)). Version 1.0.1 stays the stable, recommended file.
 
 ## What 2.0 changes
 
@@ -15,6 +15,8 @@ This wiki describes the **2.0 beta** ([2.0.0-beta.1 release page](https://github
 - **The Warehouse Port** serves pipes and hoppers, and the **Warehouse Network Link** connects your warehouse to Applied Energistics 2 and Refined Storage 2.
 - **Easier commanding:** a command wheel for the baton, a look-at panel for your NPCs and worksites, and worksites that say why they are idle.
 - **Every screen has a new look**, with tabs and a help line that explains whatever you hover.
+- **Conquest.** Claiming the structures of the world raises how many NPCs you may own and how far your town halls reach. Each walled faction town is a capital you can claim at its capital hall. See [[Conquest]].
+- **Capital recruits.** A claimed capital trains its own unit: the Knight, Warband, Wizard or Sapper, each with an ability of its own. See [[Capital recruits|Capital-recruits]].
 - **A world opened in the beta can't go back to 1.0.x:** 1.0.1 would delete its faction NPCs and your NPCs' tiers. Read [[Updating from 1.0.x|Updating-from-1.0]] first.
 
 ## Where to start
@@ -27,6 +29,7 @@ This wiki describes the **2.0 beta** ([2.0.0-beta.1 release page](https://github
 ## All pages
 
 - Basics: [[Getting Started|Getting-Started]] · [[NPCs]] · [[Commanding NPCs|Commanding-NPCs]] · [[Town Hall and Beds|Town-Hall-and-Beds]]
+- Conquest: [[Conquest]] · [[Living in a conquered structure|Living-in-a-conquered-structure]] · [[Capital recruits|Capital-recruits]]
 - Work and storage: [[Worksites]] · [[Warehouse]] · [[Warehouse Armoury|Warehouse-Armoury]] · [[Warehouse Port and Network Link|Warehouse-Port-and-Network-Link]]
 - The wider world: [[Traders and Factions|Traders-and-Factions]] · [[Siege Weapons|Siege-Weapons]] · [[Structures and the Drafting Station|Structures-and-Drafting-Station]]
 - Setup: [[Compatibility]] · [[Configuration]] · [[Updating from 1.0.x|Updating-from-1.0]]

@@ -11,6 +11,8 @@ A trader NPC walks a route with a **trade order** and sells to players.
   - **Route:** where it walks, in order, how long it waits at each point, and at which point it takes its food.
   - **Restock:** what it puts away, and what it takes to restock.
 - Players trade with it from its screen (**Trades** on the NPC's screen, or right-click it as another player).
+  - You, your team and your friends get the NPC's screen with a right-click. Everyone else gets the trade screen.
+- **Food:** a trader trades with other players only while it has food. A trader placed from a newly crafted spawner starts with none, so feed it first (the route point where it takes its food). A hungry trader tells a customer "This trader is hungry and won't trade until it is fed."
 
 <img src="https://raw.githubusercontent.com/wiki/Mahd-Labs/AncientWarfare2-Reforged/img/trade_order_after.png" width="420" alt="Trade order">
 
@@ -20,6 +22,9 @@ A trader NPC walks a route with a **trade order** and sells to players.
 
 - The trades are a list at the top. Pick one to see **You pay** and **You get**, then press **Trade**.
 - When a trade is greyed, the line below says why (for example, what you lack).
+- One player trades with a trader at a time. Anyone else is told "This trader is busy with another player."
+- The trader's stock can't be taken or filled through the trade screen. Only a trade moves it.
+- If the owner changes the trades while your screen is open, your next **Trade** trades nothing and the list shows the new trades. Pick again and press Trade.
 
 ## Factions
 
@@ -32,18 +37,19 @@ Each player has a **standing** with each faction:
 - **0 or more:** neutral or friendly.
 - **Trading** with a friendly faction's trader raises your standing by 2. **Killing** one of its NPCs lowers it, by 10 to 50 depending on the faction.
 - Standing with the hostile factions is fixed and never changes.
-- Where you start (the bundled defaults; servers can change them):
+- Where you start (the bundled defaults, which servers can change):
   - **Friendly at 50:** Nogg, Reiksgard, Good, Elf, Dwarf.
   - **Friendly at 20:** Shakayana, Zamurai, Guild, Wizardly, Amazon, Sealsker, Vyncan, Hobbit, Ent, Gnome.
   - **Hostile at −1000:** every other faction, for example Empire, Norska, Sarkonid, Xoltec, Witchbane, Buffloka, Zimba, Orc, Brigand, Pirate, Undead and Demon.
 - Factions are also hostile or friendly to each other.
-- Operators can read a player's standings with `/awfaction get <player>`. Servers can set other starting standings in `ancientwarfare-npc.toml` (`starting_faction_standings`); this works only for factions whose standing can change (the friendly ones), and the hostile factions always start at −1000.
+- Operators can read a player's standings with `/awfaction get <player>`. Servers can set other starting standings in `ancientwarfare-npc.toml` (`starting_faction_standings`). This works only for factions whose standing can change (the friendly ones), and the hostile factions always start at −1000.
 
 ### Faction traders
 
 - Faction traders sell from their faction's trade lists.
 - Each trade can be made a few times and then **refills over time**. A sold-out trade says "Sold out. Refills in …".
 - Trades that name items from mods you don't have are left out.
+- A faction trader trades with one player at a time, and anyone else is told it is busy.
 
 <img src="https://raw.githubusercontent.com/wiki/Mahd-Labs/AncientWarfare2-Reforged/img/trade_faction_after.png" width="420" alt="Faction trader">
 
@@ -52,11 +58,13 @@ Each player has a **standing** with each faction:
 Many faction structures have a **protection flag**.
 
 - While the flag is unclaimed, you can't open the structure's chests ("You can't open the inventory until you claim the flag").
-- Right-click the flag to claim it. This works only when no hostile NPC and no spawner is left inside the structure; otherwise the closest enemy or the spawner is marked for a moment.
+- Right-click the flag to claim it. This works only when no hostile NPC and no spawner is left inside the structure. Otherwise the closest enemy or the spawner is marked for a moment.
 - Once claimed, the message says "You have conquered <structure>", the flag is yours, and the structure's sound blocks go quiet.
+- A claimed structure counts as a conquest, which raises your population cap and town hall reach. See [[Conquest]] and [[Living in a conquered structure|Living-in-a-conquered-structure]].
 
 ## Creative: setting up a faction trader
 
+- In creative mode, a **sneak click** on another player's trader opens its NPC screen, where you can promote it for free. A plain click still opens the trade screen.
 - In creative mode, a faction trader's setup screen lets you choose a trade template. Picking one gives the trader that template's trades and keeps it where it is.
 - A template none of whose trades can be used in your game is refused, and the screen says so.
 - A trader you set up yourself stays in the world even when you remove all its trades. A trader that nobody set up, and that has no trades, leaves as before.

@@ -5,7 +5,7 @@
 
 - Worksite screens get tabs along the top (inventory, workers, sides, bounds) instead of buttons at the bottom.
 - The bounds tab moves and sizes the area with arrow and +/- buttons on a grid, and can switch the outline in the world on or off.
-- A status line at the bottom says what the worksite is doing (here: "Nothing to do"); hovering anything explains it.
+- A status line at the bottom says what the worksite is doing (here: "Nothing to do"). Hovering anything explains it.
 
 ---
 Back to [[The interface, before and after|UI-Before-and-After]]

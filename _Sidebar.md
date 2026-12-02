@@ -9,6 +9,9 @@
 - [[NPCs]]
 - [[Commanding NPCs|Commanding-NPCs]]
 - [[Town Hall and Beds|Town-Hall-and-Beds]]
+- [[Conquest]]
+- [[Living in a conquered structure|Living-in-a-conquered-structure]]
+- [[Capital recruits|Capital-recruits]]
 - [[Worksites]]
 
 **Storage**
