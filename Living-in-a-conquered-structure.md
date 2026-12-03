@@ -9,7 +9,7 @@ Many structures that generate in the world fly a protection flag. While nobody o
 
 ## Moving in
 - **Chests:** once you own the flag, the structure's chests open for you, your team and your friends. Other players stay locked out.
-- **Town hall:** place a town hall inside the structure. It tells you whether its range covers the whole structure ("This hall covers …") or whether the structure reaches past it. A new town hall starts at the largest range the server allows (100 blocks by default).
+- **Town hall:** place a town hall inside the structure. It tells you whether its range covers the whole structure ("This hall covers …") or whether the structure reaches past it. A new town hall starts at a range of 100 blocks. Each conquest lets you set it 10 blocks higher, up to 300.
 - **Beds:** NPCs without a home you set take the bed nearest their town hall, within 48 blocks. Beds in the structure are used if they are that close to the hall.
 - **Food:** set an upkeep order on one of the structure's chests, or keep food in the town hall.
 

@@ -31,6 +31,7 @@
   - With `sapper_charge_fire` on, a fire from the satchel charge can spread like any fire, also into protected areas.
   - With Ars Elemental, Envenom from a Wizard only puts Poison on again: its casts come too far apart for Venom. See [[Capital recruits|Capital-recruits]].
 - **`/awstructure reload`** loads every structure template again. In our tests on a server with 2 GB of memory and a player online, it ran out of memory. With 4 GB it finished. On a server with less than 4 GB, restart the server instead.
+- **Town templates:** a town template (`.awt`) in the included folder with a bad number or a line with parts missing stops the mod from loading. The error does not name the file. Remove your own town templates one by one to find it.
 - **Fleeing workers** don't outrun a monster that chases them. It will usually catch them. Guards and walls keep them alive.
 - **Screens** were checked mostly at GUI scales 2 and 3, in English and German. Tell us if anything overlaps or is cut off at your scale or in your language.
 - **German** texts are new and not yet read by a native speaker. Faction NPC names and some admin screens are still in English.

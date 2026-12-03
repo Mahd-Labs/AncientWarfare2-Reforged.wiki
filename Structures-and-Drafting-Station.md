@@ -45,7 +45,7 @@ The item is called **Drafting Bench**, and its screen is titled Drafting Station
 
 - Put your `.aws` and `.awt` (town) templates into `config/ancientwarfare/structures/included/`. They are converted when they load.
 - Blocks and items of mods that are not installed are skipped. Templates that need such mods are left out, and the log says how many.
-- **A template in that folder that needed fixes is rewritten in place,** as in the original. Keep a copy of your originals.
+- The mod reads your templates and does not change the files. Keep a copy of your originals anyway.
 - The bundled pack loads by default (`load_default_structure_pack`).
 
 ---

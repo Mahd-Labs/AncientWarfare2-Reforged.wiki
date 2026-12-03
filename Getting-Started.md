@@ -7,8 +7,8 @@ This page takes you from nothing to a first working farm. In 2.0 nothing needs r
 The town hall feeds and houses the NPCs in its reach. Place it where your town will be.
 
 - **Recipe:** stone bricks in the four corners, a chest in the centre, logs left and right of it and below it. The top middle stays empty.
-- Its screen has a **Hall** tab (name, range and food stock) and a **Deaths** tab.
-- The range starts at the server's `town_hall_max_range` (100 by default), which is also the most it allows.
+- Its screen has a **Hall** tab (name, range and food stock), a **Scout** tab, an **NPCs** tab and a **Deaths** tab.
+- The range starts at the server's `town_hall_max_range` (100 by default). Each conquest lets you set it 10 blocks higher, up to 300. See [[Conquest]].
 - Put food into its food stock. Rotten flesh doesn't count.
 
 More on the [[Town Hall and Beds|Town-Hall-and-Beds]] page.

@@ -4,7 +4,7 @@
 <table><tr><th>Before</th><th>After</th></tr><tr><td><img src="https://raw.githubusercontent.com/wiki/Mahd-Labs/AncientWarfare2-Reforged/img/siege_load_before.png" width="420" alt="siege_load, before"></td><td><img src="https://raw.githubusercontent.com/wiki/Mahd-Labs/AncientWarfare2-Reforged/img/siege_load_after.png" width="420" alt="siege_load, after"></td></tr></table>
 
 - The stats page was one plain list of raw values (true / false, minimum and maximum). Now each value has a label in words, Yes / No answers and ranges in degrees.
-- The load page had Stats and Pack buttons. Now stats, ammo and inventory are tabs, and the ammo tab names what the weapon fires and has a Pack up button.
+- The load page had Stats and Pack buttons. Now Load, Stats and Ammo are tabs. The Ammo tab names what the weapon fires, and Pack up is on the Load tab.
 
 ---
 Back to [[The interface, before and after|UI-Before-and-After]]
