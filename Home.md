@@ -1,5 +1,7 @@
 # Ancient Warfare 2: Reforged
 
+<img src="https://raw.githubusercontent.com/wiki/Mahd-Labs/AncientWarfare2-Reforged/img/logo_banner.png" width="640" alt="Ancient Warfare 2: Reforged logo: soldiers and a trebuchet in front of a capital">
+
 Ancient Warfare 2: Reforged is an unofficial port of Ancient Warfare 2 (version 2.7.0 for Minecraft 1.12.2) to Minecraft 1.21.1 on NeoForge. It is not made or endorsed by the original authors.
 
 With it you build a town that works for you. NPC workers run farms, quarries and workshops, couriers carry goods between them, and soldiers and archers guard them. You can also explore faction towns and structures, build them from templates, and fight with stationary siege weapons.
