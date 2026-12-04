@@ -1,6 +1,6 @@
 # Updating from 1.0.x
 
-**Version 1.0.1 stays the stable, recommended file.** The 2.0 beta is for players who want to try the redesign. Download and full notes: [2.0.0-beta.2 release page](https://github.com/Mahd-Labs/AncientWarfare2-Reforged/releases/tag/v2.0.0-beta.2).
+**Version 1.0.1 stays the stable, recommended file.** The 2.0 beta is for players who want to try the redesign. Download and full notes: [2.0.0-beta.3 release page](https://github.com/Mahd-Labs/AncientWarfare2-Reforged/releases/tag/v2.0.0-beta.3), released 2026-12-03.
 
 ## Before you update
 
@@ -11,9 +11,21 @@
 - **On a server, every player needs the same beta file.**
 - Don't keep an older `ancientwarfare-*.jar` next to the new one.
 
+## From 2.0.0-beta.2
+
+- **Worlds from beta 2 load as they are.** New config keys are added with their defaults. See [[Configuration]], "New in 2.0.0-beta.3".
+- **Your structure chance stays as it was.** Beta 3 lowers the default `random_generation_chance` to 0.04 (was 0.075), about half as many single structures. An `ancientwarfare-structure.toml` that already exists keeps its own value. Set it to 0.04 there, or delete the line, to get the new default.
+- **Beta 2 and beta 3 work together.** A beta 2 player can join a beta 3 server and a beta 3 player can join a beta 2 server. A player still on beta 2 sees some new messages in English, and a locked chest that is not a full block looks as if it breaks and then comes back. Give everyone the beta 3 file when you can.
+- **Claimed structures open by every flag now.** See [[Living in a conquered structure|Living-in-a-conquered-structure]].
+  - If you claimed only some of the flags of a structure, its chests can be locked for you now. Claim the other flags.
+  - In a capital with its hall, the hall decides. Players who got in only through a flag of someone the hall holder is not friendly with lose that access.
+  - Generated chests of a structure whose flag lay far away in an unloaded chunk used to be open to everyone. They are now locked once a chunk with one of its flags has loaded, until the flags are claimed.
+  - Each flag joins its structure's record the first time its chunk loads.
+- **Structures already in your world do not change.** Stand-ins, loot and the new biome rules work only in new chunks.
+
 ## From 2.0.0-beta.1
 
-- **The network version changed.** A 2.0.0-beta.2 server refuses beta 1 clients, and a 2.0.0-beta.2 client can't join a 2.0.0-beta.1 server. The server and every player need the same 2.0.0-beta.2 file.
+- **The network version changed in beta 2.** A beta 2 or beta 3 server refuses beta 1 clients, and a beta 2 or beta 3 client can't join a beta 1 server.
 - Worlds from beta 1 load. New config keys are added with their defaults. See [[Configuration]], "New in 2.0.0-beta.2".
 - Armouries from beta 1 start with **Special arrows** off, and medics with **Heals all** off.
 - NPCs you already have stay, even above the new population cap. See [[Conquest]].

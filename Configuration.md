@@ -15,10 +15,11 @@ In the game you can also open them: Game Menu → Mods → Ancient Warfare 2: Re
 | `ancientwarfare-vehicle.toml` | siege weapons and their ammunition |
 | `ancientwarfare-npc-client.toml` | your own computer: screens, NPC skins, name plates, the look-at panel, the command wheel |
 | `ancientwarfare-vehicle-client.toml` | your own computer: siege weapon name plates and overlay |
+| `ancientwarfare-structure-client.toml` | your own computer: the tint of the structure builder's preview |
 | `ancientwarfare-epicfight-server.toml` | Epic Fight animations. Created only when Epic Fight is installed (a copy in a world's `serverconfig/` folder overrides it for that world) |
 
 - The first five are read by the server and by every client from their own copy. Nothing is sent from the server. **Gameplay follows the server's copy.** Some sections say in their comments that client and server must match, so give players the same five files as the server.
-- The two `-client` files matter only on each player's own computer and can differ.
+- The three `-client` files matter only on each player's own computer and can differ.
 - The mod reads a file again when it is saved while the game runs. Settings used once at start-up (such as `load_default_structure_pack`) need a restart. When in doubt, restart.
 - Settings of the warehouse armoury, port, Network Link and town hall are kept in each block, on its screen, not in the config.
 
@@ -63,6 +64,34 @@ In the game you can also open them: Game Menu → Mods → Ancient Warfare 2: Re
 **Client** (`ancientwarfare-npc-client.toml`)
 - `render_town_bounds` (false): town borders on or off. The same switch as the map tile on the town hall screen and the "Show town borders" key.
 
+## New in 2.0.0-beta.3
+
+**`ancientwarfare-structure.toml`**, section `a_world-gen_settings`
+- `content_mapping_enabled` (true): blocks, items and creatures of templates whose mod is missing take the new name the same mod uses now, or a stand-in. Off: they are left out as before. See [[Structures and the Drafting Station|Structures-and-Drafting-Station]].
+- `content_mod_priority` (empty): mod ids whose stand-ins win when several installed mods could fill a missing block, for example `["supplementaries", "quark"]`. Empty: the pick follows the world seed and the structure's place.
+- `content_size_margin` (0.2, from 0 to 2): how many blocks wider or taller a stand-in creature may be than the old one. 0 is the strict check.
+- `content_loot_fill` (true): chest slots whose item is from a missing mod are filled from a loot table when the chest is placed. Off: such a slot gets a plain stand-in of the same kind.
+- `structure_biomes_mod_fill` (true): a template that lists vanilla biomes may also generate in modded biomes of the same kind. Vanilla biomes are never added.
+- `structure_max_underfill_depth` (8, from 0 to 4096): world generation does not place a ground structure where the ground under its footprint lies more than this many blocks below it, so it does not stand on a pillar of fill. The footprint is checked on a 4-block grid. Water counts from its surface, not its floor. 0 turns the limit off, as in 1.12. Commands, the drafting station and the builders are not limited.
+- `structure_max_overhead` (8, from 0 to 64): world generation does not place a ground structure where its sampled columns have more than this many blocks of terrain above its top. Above the structure the terrain is cut as a slope instead of a straight 50-block box. 0 brings back the old box and no limit.
+- `structure_min_blend_border` (true): ground structures from world generation get a smoothing border of at least 3 blocks, up to 8 where the edge is higher. A template's own larger border wins. Off keeps the template's border. With this or the overhead limit on, a new ground structure keeps 10 blocks (or its border, if larger) from a town's area, and from other structures when `structure_min_distance` is lower.
+- `structure_min_distance` (48, from 0 to 256): world generation of single structures does not place a structure where an existing structure's box lies within this many blocks of its footprint, edge to edge in x and z, at any height. A refused site is an ordinary failed try. Towns, guaranteed capitals, the buildings of a town, commands, the drafting station and the builders are not held to it, and a town or capital does not count as a structure for it. Only new chunks. An existing config gains the key with 48. 0 switches it off.
+- `random_generation_chance` now defaults to 0.04 (was 0.075), so about half as many single structures are attempted. An existing `ancientwarfare-structure.toml` keeps the value written there. To take the new default, set it to 0.04 in that file, or delete the line and the game writes the default back.
+- `capital_regions_enabled` (true): guaranteed capitals, one walled capital of each faction planned in each 3 x 3 block of capital regions where fitting free land is left, built in land that generates new. Off: no new plans or builds, and the land kept for planned capitals is free for structures and towns again. Capitals already built stay. Also off while `enable_town_generation` is off. See [[Structures and the Drafting Station|Structures-and-Drafting-Station]].
+- `capital_region_size` (128, from 96 to 512): side of a capital region in chunks, 128 is 2048 blocks. A world keeps the size it had when its first capital plan was made. A later change is ignored for that world, with one log line at the first new chunk after a server start.
+- `capital_region_build_tries` (3, from 1 to 10): refused builds of one faction's capital in one 3 x 3 block of regions before it gives up there. A build is refused when a chunk of its square was generated without it or the town's area check fails, and the capital moves to its next spot. Moves caused by a player's changes use no try.
+- `capital_gap_same_faction` (400, from 0 to 1440): blocks between a guaranteed capital and an ordinary town of the same faction.
+- `capital_gap_other_faction` (800, from 0 to 1440): blocks between a guaranteed capital and an ordinary town of another faction or of none. Two capitals keep `town_min_distance` (1440).
+
+**Client** (`ancientwarfare-structure-client.toml`, a new file, section `client_side_settings`)
+- `preview_tint` (0.7, from 0 to 1): how strongly the structure builder's preview is tinted blue and made see-through. 0 brings back the solid look.
+
+**Registry files for pack makers**
+- `registry/structure/content_map.json` (new names and stand-ins) and `registry/structure/substitutions.json` (biome kinds in `biomes`, extra biomes in `biome_extras`, the biomes each faction's capital may use in `capital_biomes`) can be copied to `config/ancientwarfare/registry/structure/` with only the rows you change. Your rows replace the built-in rows of the same name, and the other built-in rows stay.
+- A copy of any registry file that is valid JSON but fails partway is now left out with an error naming it, and the built-in file is used.
+
+**NPC skins:** png files in `config/ancientwarfare/npc/skins` are NPC skins again. See [[NPCs]].
+
 ## Improvements over the original, and how to switch them off
 
 Where this port behaves differently from Ancient Warfare 2 for 1.12, a switch restores the original. The keys are in the section `[improvements]`, except the three `town_search_*` keys, which are in `[a_world-gen_settings]`.
@@ -105,7 +134,7 @@ Where this port behaves differently from Ancient Warfare 2 for 1.12, a switch re
 - `enable_world_generation` (section `[02_server_settings]`), `enable_structure_generation`, `enable_town_generation` (section `[a_world-gen_settings]`): turn all world generation, single structures or towns off.
 
 The next keys are in `[a_world-gen_settings]`:
-- `random_generation_chance` (0.075): chance per chunk that a structure is attempted.
+- `random_generation_chance` (0.04, 0.075 before beta 3): chance per chunk that a structure is attempted. A config file written by an older version keeps its own value.
 - `town_generation_chance` (0.125) and `town_min_distance` (1440): chance per chunk that a town is attempted, and the least distance between towns.
 - `spawn_protection_radius` (400): no random structures this close to the world spawn.
 - `load_default_structure_pack` (true): load the bundled templates.
@@ -121,7 +150,7 @@ The next keys are in `[a_world-gen_settings]`:
 
 **`ancientwarfare-vehicle.toml`**:
 - `shots_destroys_blocks` (true), `block_fires` (true): whether siege shots break blocks and start fires.
-- `allow_friendly_fire` (false): whether shots can hurt friendly NPCs and players.
+- `allow_friendly_fire` (false): whether shots can hurt friendly NPCs and players. On, siege shots of an NPC crew also hurt NPCs of their own side in their line.
 - `owned_soldiers_use_ammo` (true): whether your NPC crews need ammunition.
 
 **`ancientwarfare-core.toml`**:
@@ -146,9 +175,11 @@ In Controls, under "Ancient Warfare 2: Reforged" (Show work area outlines is und
 
 ## Commands (operators)
 
-The main ones (others exist: `/awresearch`, `/awutils`, `/awstructure`, `/awwarehouse`, `/awnpcdebug`, `/awteams`):
+The main ones (others exist: `/awresearch`, `/awutils`, `/awwarehouse`, `/awnpcdebug`, `/awteams`):
 
-
+- `/awtown list` and `/awtown generate <town> [<x> <z>]`: list the town templates, or build a whole town. See [[Structures and the Drafting Station|Structures-and-Drafting-Station]].
+- `/awcapital locate [faction]`: where the guaranteed capitals are planned or built. See [[Structures and the Drafting Station|Structures-and-Drafting-Station]].
+- `/awstructure missing [biomes|blocks|items|entities|templates] [name]`: a count of what was missing from the templates, or with a kind the list and what each became. `/awstructure reload` loads the templates again.
 - `/awfaction get <player>`: shows a player's faction standings.
 - `/awnpctier`: read or set an NPC's tier, for testing. It keeps the NPC's level and banks none. A lower tier brings the level down to that tier's cap.
 

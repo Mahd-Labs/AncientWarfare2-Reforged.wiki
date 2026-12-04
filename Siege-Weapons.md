@@ -49,13 +49,14 @@ One screen with three tabs:
 - An owned **siege engineer** finds an unmanned siege weapon within 30 blocks, walks to it and mounts it. Load the weapon so the crew can fire. The engineer needs food.
 - Owned crews use ammunition from the weapon (`owned_soldiers_use_ammo`, on by default).
 - Crews aim ahead of moving targets. Each crew level removes a share of the scatter, up to half of it. Server owners can switch both off (see [[Configuration]]).
+- **Faction crews** hit the factions they are hostile to and spare their own faction and those it is at peace with. A shot that spares someone flies on and can hit an enemy behind. With friendly fire off, your crews spare your own NPCs and friends in the same way.
 - There is no spawner recipe for a siege engineer in this beta. Siege engineers you already have, and the one in the creative menu, still work.
 
 ## World settings
 
 Server owners can choose, in `ancientwarfare-vehicle.toml`:
 - whether shots break blocks (`shots_destroys_blocks`) and start fires (`block_fires`),
-- whether shots can hurt friendly NPCs and players (`allow_friendly_fire`, off by default).
+- whether shots can hurt friendly NPCs and players (`allow_friendly_fire`, off by default). On, the shots of an NPC crew also hurt NPCs of their own side in their line. Melee and arrows still don't hurt the other NPCs of your side. Your siege engineers are the exception: they take melee and arrows from anyone.
 
 ---
 Back to [[Home]]

@@ -4,7 +4,7 @@ Ancient Warfare 2: Reforged is an unofficial port of Ancient Warfare 2 (version 
 
 With it you build a town that works for you. NPC workers run farms, quarries and workshops, couriers carry goods between them, and soldiers and archers guard them. You can also explore faction towns and structures, build them from templates, and fight with stationary siege weapons.
 
-This wiki describes the **2.0 beta**, now 2.0.0-beta.2, released 2026-12-02 ([2.0.0-beta.2 release page](https://github.com/Mahd-Labs/AncientWarfare2-Reforged/releases/tag/v2.0.0-beta.2)). Version 1.0.1 stays the stable, recommended file.
+This wiki describes the **2.0 beta**, now 2.0.0-beta.3, released 2026-12-03 ([2.0.0-beta.3 release page](https://github.com/Mahd-Labs/AncientWarfare2-Reforged/releases/tag/v2.0.0-beta.3)). Version 1.0.1 stays the stable, recommended file.
 
 ## What 2.0 changes
 

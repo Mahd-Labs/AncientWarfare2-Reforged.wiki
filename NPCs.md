@@ -43,6 +43,7 @@ Right-click your NPC to open its screen.
 <img src="https://raw.githubusercontent.com/wiki/Mahd-Labs/AncientWarfare2-Reforged/img/npc_inventory_after.png" width="420" alt="NPC screen">
 
 - **Top:** its name (type to change it), its type and a **Skin** button.
+- **Your own skins:** put png files into `config/ancientwarfare/npc/skins` (sub folders work too). Pick them as custom skins with the **Skin** button, or name them for an NPC type in a `skin_pack.meta` file in that folder, one line each, for example `worker=my_worker.png`. Each player needs the same files, because the server does not send them. A file that can't be read is left out, and the log names it.
 - **Middle, next to the slots:** level, tier, experience and the **Promote** button.
 - **Right:** **Follow**, **Set home**, **Pointer** (workers), **Repack** (turns the NPC back into an item), and the **Armoury** switch.
   - Traders have **Trades**, bards have **Tunes**, and in creative mode there is a **Creative** button.

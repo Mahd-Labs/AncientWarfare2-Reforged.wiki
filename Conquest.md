@@ -72,6 +72,7 @@ All need operator level 2.
 | `/awconquest set <player> <n>` | sets the player's conquests to n |
 | `/awconquest add <player> <n>` | adds n conquests (negative n takes them away) |
 | `/awconquest recount <player>` | counts the player's NPCs again from the loaded areas. Others are added when their chunks load |
+| `/awcapital locate [faction]` | where the guaranteed capitals are planned or built, see [[Structures and the Drafting Station|Structures-and-Drafting-Station]] |
 | `/awcapital place` | sets the capital hall on the block you look at (within 20 blocks), for the capital town there. A town that already has a hall gets it moved, and the claim stays. |
 
 ## Worlds without structure generation
@@ -107,12 +108,20 @@ In `ancientwarfare-structure.toml`, section `a_world-gen_settings`:
 | Key | Default | What it does |
 |---|---|---|
 | `capital_halls_enabled` | true | walled faction towns get a capital hall. Off: no new hall is placed, and halls already standing stay. |
+| `capital_regions_enabled` | true | guaranteed capitals, see below. Off: no new ones are planned or built, and capitals already built stay. |
 
 Who owns how many NPCs and who conquered what is saved in the world's data file `AWPopulationData`.
 
 ## Capital halls
 
 The walled towns of the five factions are their **capitals**: the Empire Walled City, the Norska Walled Town, the Nogg Walled Town, the Sarkonid Walled Town and the Undead Walled Graveyard. Each one has a **capital hall**, a town hall for the whole town.
+
+### Guaranteed capitals
+- Since beta 3 the mod plans one walled capital of each faction in each 3 x 3 block of capital regions of 2048 blocks, where it finds fitting free land. They are built in land that generates new.
+- Two guaranteed capitals are at least 1440 blocks apart. Ordinary towns keep 400 blocks from a capital of their own faction and 800 from one of another faction.
+- Standing in a planned capital's town area makes its build wait. Placing or breaking a block by hand in its square moves it to another spot. Grass, flowers, torches and other blocks that break at once or can be replaced do not count.
+- In an existing world they appear in land nobody has explored yet.
+- Operators find them with `/awcapital locate`. All details are in [[Structures and the Drafting Station|Structures-and-Drafting-Station]].
 
 <img src="https://raw.githubusercontent.com/wiki/Mahd-Labs/AncientWarfare2-Reforged/img/conquest_capital_view.png" width="420" alt="Capital screen of an unclaimed capital hall with the Claim button">
 
@@ -138,6 +147,7 @@ The walled towns of the five factions are their **capitals**: the Empire Walled 
 ### Town halls and flags inside a capital
 - While a capital is **unclaimed**, nobody in survival can place a town hall in it or claim its protection flags: "Claim this capital at its capital hall first."
 - Once it is claimed, the claimer's side can place town halls and claim the town's flags (this gives no extra conquest). Others are told "This capital belongs to …".
+- Chests and digging in a capital with its hall are open to the hall holder and everyone friendly with them, without claiming each flag. Anyone else needs every flag of the town. For them chests stay locked and blocks are very slow to dig, from 3 blocks below the town's ground to 37 above it. A click on a locked chest there says "Claim this town at its capital hall to open this." or "This capital belongs to …".
 - A smaller structure that lies inside a capital's footprint keeps its own flag and its own conquest.
 - Creative players can still place town halls inside a capital.
 

@@ -20,7 +20,9 @@
 - **The Warehouse Port shows other mods at most 54 slots**, one stack of each kind. For AE2 or Refined Storage 2, use the Network Link.
 - **FTB Teams** support is new and untested with real players. See [[Compatibility]].
 - **FTB Teams and conquest:** conquests count for every member of an FTB Teams party. It has not yet been tried in a game with FTB Teams installed.
-- **Versions must match:** a 2.0.0-beta.2 server refuses beta 1 and 1.0.x clients when they connect (and a 2.0.0-beta.2 client is refused by older servers). Client and server must run the same version.
+- **Versions:** a beta 3 server refuses beta 1 and 1.0.x clients when they connect (and a beta 3 client is refused by those servers). Beta 2 and beta 3 work together.
+  - A player still on beta 2 sees a locked chest that is not a full block break at normal speed and then come back.
+  - A beta 3 player on a beta 2 server gets no message when clicking a locked chest.
 - **Town borders** at a very low render distance (4 chunks): seen from outside, the far half of a large box may not be drawn. At render distance 12 the whole box is drawn.
 - **NPCs tab:** an NPC in an unloaded chunk is shown where it was when its chunk unloaded, not where it is now, and only once it has unloaded after the update.
   - **Find** has not been tried for an FTB Teams ally's NPCs, nor with shader packs.
@@ -30,8 +32,11 @@
   - Ability cooldowns are not saved: a recruit that loads again starts with its ability ready.
   - With `sapper_charge_fire` on, a fire from the satchel charge can spread like any fire, also into protected areas.
   - With Ars Elemental, Envenom from a Wizard only puts Poison on again: its casts come too far apart for Venom. See [[Capital recruits|Capital-recruits]].
-- **`/awstructure reload`** loads every structure template again. In our tests on a server with 2 GB of memory and a player online, it ran out of memory. With 4 GB it finished. On a server with less than 4 GB, restart the server instead.
-- **Town templates:** a town template (`.awt`) in the included folder with a bad number or a line with parts missing stops the mod from loading. The error does not name the file. Remove your own town templates one by one to find it.
+- **Structures from missing mods:** the stand-ins were tried with only a few mods installed, Ice and Fire Community Edition among them. Most other mod combinations have not been tried in a game.
+  - Creatures' hands and armour, traders and chests with their own loot settings get plain stand-in items of the same kind, not loot.
+- **Survival builds:** removing a mod while a drafting station is still collecting its resources has not been tried, and the station may then wait forever. Cancel it if that happens.
+- **`/awtown generate`** was tried on flat test worlds and on a normal overworld, on a server and in single player. Large towns on steep or wet ground, the Nether, the End, and the Empire and Undead capitals made by the command have not been tried.
+- **Protection** was tried with teams and with allies. A real FTB Teams ally has not been tried.
 - **Fleeing workers** don't outrun a monster that chases them. It will usually catch them. Guards and walls keep them alive.
 - **Screens** were checked mostly at GUI scales 2 and 3, in English and German. Tell us if anything overlaps or is cut off at your scale or in your language.
 - **German** texts are new and not yet read by a native speaker. Faction NPC names and some admin screens are still in English.

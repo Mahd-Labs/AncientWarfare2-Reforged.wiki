@@ -84,6 +84,7 @@ ServerCore's activation range lets an entity with no player within 16 blocks tic
 
 - Every screen of the mod can be restyled. Its textures are GUI sprites under `assets/ancientwarfare/textures/gui/sprites/`, with nine-slice scaling.
 - Buttons, checkboxes, text fields and slots use vanilla's own sprites, so the High Contrast pack and dark GUI packs change them too.
+- Changing resource packs while the game runs, or any reload such as F3+T, now works with the mod installed. In 1.0.x and beta 2 the reload failed and the selected packs were dropped.
 
 ---
 Back to [[Home]]

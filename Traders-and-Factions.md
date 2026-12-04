@@ -41,7 +41,7 @@ Each player has a **standing** with each faction:
   - **Friendly at 50:** Nogg, Reiksgard, Good, Elf, Dwarf.
   - **Friendly at 20:** Shakayana, Zamurai, Guild, Wizardly, Amazon, Sealsker, Vyncan, Hobbit, Ent, Gnome.
   - **Hostile at −1000:** every other faction, for example Empire, Norska, Sarkonid, Xoltec, Witchbane, Buffloka, Zimba, Orc, Brigand, Pirate, Undead and Demon.
-- Factions are also hostile or friendly to each other.
+- Factions are also hostile or friendly to each other. The factions that are hostile to the lizardmen now fight them too. A copy of `registry/npc/factions.json` in your config folder that still says "lizardmen" keeps the old behaviour, and the server log names it. Change it to "lizardman" there.
 - Operators can read a player's standings with `/awfaction get <player>`. Servers can set other starting standings in `ancientwarfare-npc.toml` (`starting_faction_standings`). This works only for factions whose standing can change (the friendly ones), and the hostile factions always start at −1000.
 
 ### Faction traders
@@ -57,9 +57,10 @@ Each player has a **standing** with each faction:
 
 Many faction structures have a **protection flag**.
 
-- While the flag is unclaimed, you can't open the structure's chests ("You can't open the inventory until you claim the flag").
+- While its flags are unclaimed, you can't open the structure's chests. A click on a locked chest says on the action bar what is missing, for example "Claim every flag of this place to open this. 2 left."
+- A structure with several flags opens for you when every one of its flags is claimed by you or your side.
 - Right-click the flag to claim it. This works only when no hostile NPC and no spawner is left inside the structure. Otherwise the closest enemy or the spawner is marked for a moment.
-- Once claimed, the message says "You have conquered <structure>", the flag is yours, and the structure's sound blocks go quiet.
+- Once claimed, the message says "You have conquered <structure>", the flag is yours, and the structure's sound blocks go quiet. When other flags of the structure are still unclaimed, it adds how many are left before its chests open.
 - A claimed structure counts as a conquest, which raises your population cap and town hall reach. See [[Conquest]] and [[Living in a conquered structure|Living-in-a-conquered-structure]].
 
 ## Creative: setting up a faction trader
