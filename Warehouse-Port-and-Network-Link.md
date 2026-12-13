@@ -12,11 +12,13 @@ Only the owner's team can change their settings.
 
 ### Modes
 
-| Mode | What pipes and hoppers can do |
+| Mode | What pipes, hoppers and couriers can do |
 |---|---|
-| **Out only** (the default) | take items out of the warehouse, no worker energy needed |
+| **Out only** (the default) | take items out of the warehouse, no worker energy needed. Nothing can be put in |
 | **In only** | put items in. It can't empty the warehouse |
 | **In and out** | both |
+
+- **Couriers:** a courier puts items into a port only when it is set to In only or In and out. At an Out only port it puts nothing in, says nothing and walks on to its next point. The routing order screen warns about such a point.
 
 Gold marks on the block show In, red marks show Out, on every side.
 

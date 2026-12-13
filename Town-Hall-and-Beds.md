@@ -13,7 +13,7 @@ The town hall feeds and houses the NPCs in its reach, and it records the deaths 
   - Steps: ± 1, shift ± 8, ctrl to 1 or the maximum.
   - **Reach:** how far a hall's range can be set grows with your conquests, from 100 up to 300. The help line on the range says where you stand. See [[Conquest]].
 - **Food stock:** food for the NPCs that eat here. Rotten flesh doesn't count.
-- The Hall tab also shows the owner's conquests and NPCs against the population cap.
+- The Hall tab's bottom line shows the owner's conquests and NPCs against the population cap while the mouse is not on a control.
 - **Borders:** the map tile to the right of the name draws your halls' ranges in the world. See [[Conquest]].
 - Changes are saved when the screen closes.
 
@@ -22,7 +22,7 @@ The town hall feeds and houses the NPCs in its reach, and it records the deaths 
 - **Scout tab:** lists unclaimed structures near the hall. See [[Conquest]].
 - **NPCs tab:** lists the NPCs of this hall that are loaded and that you may command, grouped by job and nearest first, with each one's distance and direction from the hall. **Find** outlines that NPC for you alone for 90 seconds, through walls. Only one NPC is outlined at a time. Press Find again to restart the 90 seconds. An NPC far from you is outlined as soon as you come close enough to see it.
   - NPCs in unloaded chunks are listed after the loaded ones as "last seen … m <direction>": where the NPC was when its chunk unloaded. They have no Find button. Only the NPC's owner and the owner's teammates see these rows. Friends do not. An NPC appears this way once it has unloaded after the update.
-- **Recruit tab:** a claimed capital hall whose town trains a unit has a fifth tab, where the holder's team buys recruit spawner items with items. See [[Capital recruits|Capital-recruits]].
+- **Recruit tab:** a claimed capital hall whose town trains a unit has a sixth tab, where the holder's team buys recruit spawner items with items. See [[Capital recruits|Capital-recruits]].
 
 ## Capital halls
 
@@ -50,7 +50,7 @@ Each NPC has a home. It goes home at night and when in danger.
 ## Beds
 
 - An NPC whose home is its town hall sleeps in the **free bed nearest the hall**, within 48 blocks of it (or the hall's range, if smaller). With no free bed it sleeps near its home and looks again later.
-- When it finds no bed it can reach, it waits ("Waiting: no bed it can reach") and looks again after 1 minute, then after 2. Placing a bed, or giving it a new home, ends the wait.
+- When it finds no bed it can reach, it waits ("Waiting: no bed it can reach, N s") and looks again after 1 minute, then after 2. Placing a bed, or giving it a new home, ends the wait.
 - Beds from other mods work when they have the vanilla bed properties. A mod bed that fails in its own code is skipped instead of crashing the game.
 
 ## Night, rain and danger

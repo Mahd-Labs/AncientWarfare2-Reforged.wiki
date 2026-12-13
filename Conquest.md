@@ -27,12 +27,14 @@ Conquering the structures that generate in the world lets you keep more NPCs, an
 | 200 and up | 3 conquests |
 
 - A structure counts **once**: for whoever claims it first, and their team. Claiming another flag of the same structure later gives no credit. Someone else who claims it afterwards is told "Already conquered by someone else: it doesn't count again."
-- The chat line after a claim gives your new cap, what it added and your conquests, for example "Population cap 200 (+150) · 3 conquests".
+- A claim is refused, with a line on the action bar, while part of the structure is in a chunk that is not loaded ("Can't conquer yet: part of this structure is not loaded. Stand nearer its middle and try again.") and when the flag is not in a structure ("This flag is not in a structure. There is nothing to conquer here.").
+- The action bar names the structure in plain words, for example "You have conquered Empire Small Colony".
+- The chat line after a claim gives your new cap, what it added and your conquests, for example "Population cap 200 (+150) · 3 conquests · counts 3".
 - In a structure you claimed, natural hostile mobs may spawn again, also after a restart.
 
 ## Teams
 
-- A conquest counts for **every member of the claimer's team**, online or not. Vanilla scoreboard teams and FTB Teams parties both count (FTB Teams: see [[Known Issues|Known-Issues]]).
+- A conquest counts for **every member of the claimer's team**, online or not. Vanilla scoreboard teams and FTB Teams parties both count.
 - Allies don't share: an FTB Teams ally is a friend, not a team member.
 - The claimer is told how many team members were credited. Members who were offline hear "While you were away, your team conquered … structures." when they next log in.
 - Someone who joins a team later doesn't get the team's earlier conquests. Someone who leaves keeps the conquests they were credited with.
@@ -83,7 +85,7 @@ All need operator level 2.
 
 ## Config
 
-All in `ancientwarfare-npc.toml`, section `population`, except `town_hall_max_range` (server options section, same file).
+All in `ancientwarfare-npc.toml`, section `population`, except `town_hall_max_range` (section `02_server_settings`, same file).
 
 | Key | Default | What it does |
 |---|---|---|
@@ -97,7 +99,7 @@ All in `ancientwarfare-npc.toml`, section `population`, except `town_hall_max_ra
 | `conquest_reach_per_claim` | 10 | town hall reach added per conquest (0: conquest doesn't raise it) |
 | `town_reach_max` | 300 | highest reach by conquest (if `town_hall_max_range` is higher, that is the reach) |
 | `no_conquest_reach` | 100 | the reach when conquest is off or nothing generates |
-| `town_hall_max_range` | 100 | the starting reach, and the range new town halls start with (server options section) |
+| `town_hall_max_range` | 100 | the starting reach, and the range new town halls start with (section `02_server_settings`) |
 | `scout_report_radius` | 1000 | how far the Scout tab looks, 16 to 4000 blocks |
 | `population_check_minutes` | 10 | real minutes between population count checks |
 | `population_forget_days` | 0 (never) | days after which an NPC that hasn't been seen stops counting |
@@ -154,9 +156,10 @@ The walled towns of the five factions are their **capitals**: the Empire Walled 
 ### Borders
 - With town borders on, every capital hall near you shows the town's outline to **everyone**: gold for an unclaimed capital or one your side holds, red for a capital someone else holds.
 
-### Worlds from beta 1
+### Worlds from 1.0.x and beta 1
 - A walled town generated before capital halls existed gets its hall the first time a player walks into it, at the town centre.
-- If the town was already conquered, its hall comes **already claimed** for the player who conquered it (the earliest holder of the town's conquest, else the owner of the town's main flag). This adds no conquest. If that player can't be found yet, the hall waits.
+- A flag claimed in 1.0.x or beta 1 does not count for the hall: those versions did not save the town as conquered. Claim the hall too. A town you already cleared usually only needs the claim.
+- If the town was conquered in beta 2 or later before its hall appeared, its hall comes **already claimed** for the player who conquered it (the earliest holder of the town's conquest, else the owner of the town's main flag). This adds no conquest. If that player can't be found yet, the hall waits.
 - Until its hall appears, an old walled town keeps the old rules for town halls and flags.
 - Operators can place or move a town's hall with `/awcapital place` (see Commands).
 

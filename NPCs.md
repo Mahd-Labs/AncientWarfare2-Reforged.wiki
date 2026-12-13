@@ -28,7 +28,7 @@ Every NPC is made from a spawner item. The recipe uses gold ingots, a [[food bun
 
 | NPC | Item | What it does |
 |---|---|---|
-| Courier | white wool | carries items between places with a routing order |
+| Courier | white wool | carries items between places with a routing order (see [[Commanding NPCs|Commanding-NPCs]]) |
 | Trader | gold in the left column, food bundle top middle, white wool bottom middle, a book bottom right | travels and trades with a trade order |
 | Priest | book | raises NPCs of its town that died (see [[Town Hall and Beds|Town-Hall-and-Beds]]) |
 | Bard | lute (a bard instrument) | plays tunes |
@@ -48,7 +48,7 @@ Right-click your NPC to open its screen.
 - **Right:** **Follow**, **Set home**, **Pointer** (workers), **Repack** (turns the NPC back into an item), and the **Armoury** switch.
   - Traders have **Trades**, bards have **Tunes**, and in creative mode there is a **Creative** button.
 - **Creative players and other players' NPCs:** in creative mode you can open any other player's NPC screen with a click, and promote that NPC for free. The other controls there are greyed and do nothing for you: no orders, no gear, no other screens of that NPC.
-- **Slots:** main hand, off hand, armour, and order slots for an upkeep, work, combat or routing order.
+- **Slots:** main hand, off hand, armour, and two order slots below the hands. The upper one takes the upkeep order. The lower one takes the work, combat or routing order.
 - **Status line at the bottom:** health, home, and what it needs (for example "Needs a tool"). Hover anything for what it does.
 
 ## Levels and experience
@@ -86,13 +86,13 @@ NPCs start at **tier 1**.
 - Promoting early keeps fewer levels.
 - Server owners can change all of it (`promotion_xp_levels`, `promotion_items_tier2`, `promotion_items_tier3`, `promotion_pay_from`, where 0 and empty mean free). See [[Configuration]].
 - The look-at panel shows "Promote ready" when the button can be used.
-- Tier 4 (magic and clockwork) is not in this beta. See [[Known Issues and What Is Not In Yet|Known-Issues]].
+- Tier 4 (magic and clockwork) is not in 2.0.0. See [[Known Issues and What Is Not In Yet|Known-Issues]].
 
 ## Archers and arrows
 
 <img src="https://raw.githubusercontent.com/wiki/Mahd-Labs/AncientWarfare2-Reforged/img/npc_archer_quiver.png" width="420" alt="Archer with its quiver">
 
-- An archer has a **quiver** that holds 64 arrows per tier. Its screen shows the quiver, for example "Arrows 64 / 64".
+- An archer has a **quiver** that holds 64 arrows per tier. Its screen shows the quiver beside the **Combat** heading, for example "Combat 64 / 64". Hover the count to read "Arrows 64 / 64". With no arrows and no armoury it says "free".
 - **With real arrows** it shoots every 1.75 seconds, and each shot wears its bow.
 - **With no arrows** it shoots a free arrow every 2.5 seconds, and the bow doesn't wear.
 - **Special arrows** (tipped, spectral, other mods' arrows) go in its **off hand**. They are fired first, at targets that don't have their effect yet.
@@ -120,6 +120,7 @@ NPCs start at **tier 1**.
 - A new worker, courier or other non-soldier makes its **town hall** its home and sleeps in the free bed nearest the hall (within 48 blocks). Soldiers keep the spot where you placed them.
 - A home you set yourself (**Set home**) is never changed.
 - NPCs eat from the town hall's food stock, or from the place their upkeep order names.
+- An NPC with an upkeep order eats only from that place. When it is empty, the hungry NPC stays there and waits for food. It doesn't fight meanwhile, and it doesn't go to the town hall. Its look-at panel says "Hungry: no food".
 - **In rain**, workers with a roof over their heads keep working, and look for cover near their work before going home. Couriers ignore rain.
 - **Couriers and other non-fighters run from danger:** home, or to their town hall when the danger is at their home. They don't outrun a monster that chases them. Guards and walls are what keep them alive.
 - NPCs stuck pushing each other in a doorway step aside after a few seconds and try again.

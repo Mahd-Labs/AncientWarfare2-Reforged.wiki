@@ -17,7 +17,7 @@ The warehouse is a storage network. A **control block** has a work area, and the
 
 - Place storage, interfaces, the crafting table and the viewer **inside the control block's work area**. A block outside the area is not part of the warehouse.
 - A new warehouse's area starts at 5 x 4 blocks. Move and size it in its Bounds tab, as for [[Worksites|Worksites]].
-- **Worker energy:** filling and emptying interfaces costs energy, like a worksite. A craftsman with a hammer at the control block gives it energy, and so does power from a generator.
+- **Worker energy:** filling and emptying interfaces costs energy, like a worksite. A craftsman with a hammer at the control block gives it energy, and so does torque from a generator (see [[Torque Power|Torque-Power]]).
 
 ## The control block screen
 
@@ -78,7 +78,7 @@ Type into the search box:
 | Way | In | Out |
 |---|---|---|
 | Your hands (control block screen) | yes | yes |
-| Couriers with a routing order | into a Warehouse Port (or an interface, for items on its list) | from an interface or a port |
+| Couriers with a routing order | into a Warehouse Port set to In only or In and out (or an interface, for items on its list) | from an interface or a port |
 | Pipes and hoppers | Warehouse Port | Warehouse Interface or Warehouse Port |
 | Applied Energistics 2, Refined Storage 2 | Warehouse Network Link | Warehouse Network Link |
 

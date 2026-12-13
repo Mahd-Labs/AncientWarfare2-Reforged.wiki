@@ -19,15 +19,15 @@ Open it and read the status line at the bottom, or look at the block. Each statu
 - "Waiting for a worker": no worker at it and no generator,
 - "Nothing to plant": no seeds,
 - "Output full",
-- "Blocked, maybe a land claim".
+- "blocked, maybe a land claim".
 
 ### Where is research? How do I unlock things?
 
-There is no research in 2.0: every item can be crafted from the start. The research book and station still exist but do nothing. What research becomes is not decided yet.
+There is no research in 2.0: no item needs research. The research book, research station, quills and research notes still exist but have no function, and none of them can be crafted.
 
 ### Why can't I craft siege weapons in the crafting table?
 
-Siege weapons, their parts and most of their ammunition still use the **engineering station**. No research is needed. A few simple ammunition kinds (for example 10 kg stone shot) also craft in the crafting table.
+Siege weapons, their parts and most of their ammunition still use the **Engineering Bench**. No research is needed. A few simple ammunition kinds (for example 10 kg stone shot) also craft in the crafting table.
 
 ### How do I promote an NPC?
 
@@ -56,15 +56,15 @@ Change "Command wheel (with the baton)" in Controls. A mouse button works too.
 
 ### How do I let my friends use my NPCs and blocks?
 
-Put them on your team: a vanilla scoreboard team, or an FTB Teams party (new, untested). See [[Compatibility]].
+Put them on your team: a vanilla scoreboard team, or an FTB Teams party. See [[Compatibility]].
 
 ### How do I connect my warehouse to AE2 or Refined Storage 2?
 
 Place a **Warehouse Network Link** in the warehouse's area, and put a storage bus (AE2) or an external storage (Refined Storage 2) on it. See [[Warehouse Port and Network Link|Warehouse-Port-and-Network-Link]].
 
-### Can I go back to 1.0.1 after trying the beta?
+### Can I go back to 1.0.1 after trying 2.0?
 
-Not without losses. If you open a beta world in 1.0.1, it deletes every faction NPC (the horses of mounted ones stay, riderless), and your own NPCs load but lose their tier and kept levels. Keep a backup from before the update. See [[Updating from 1.0.x|Updating-from-1.0]].
+Not without losses. If you open a 2.0 world in 1.0.1, it deletes every faction NPC (the horses of mounted ones stay, riderless), and your own NPCs load but lose their tier and kept levels. Keep a backup from before the update. See [[Updating from 1.0.x|Updating-from-1.0]].
 
 ### Why can't I place another NPC?
 
@@ -76,7 +76,7 @@ Claim the faction capital that trains it (Empire, Norska, Nogg or Sarkonid), the
 
 ### Why don't my NPCs attack creepers?
 
-Creepers, endermen, piglins and wardens are left off the hostile list on purpose. Your NPCs still fight one that hurts them or you. See [[Capital recruits|Capital-recruits]], "What your NPCs fight".
+Creepers, endermen, piglins (not piglin brutes or zombified piglins) and wardens are left off the hostile list on purpose. Your NPCs still fight one that hurts them or you. See [[Capital recruits|Capital-recruits]], "What your NPCs fight".
 
 ### Why can't I place a town hall in a walled town?
 

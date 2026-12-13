@@ -13,6 +13,7 @@
 - [[Living in a conquered structure|Living-in-a-conquered-structure]]
 - [[Capital recruits|Capital-recruits]]
 - [[Worksites]]
+- [[Torque Power|Torque-Power]]
 
 **Storage**
 - [[Warehouse]]

@@ -20,7 +20,7 @@ The Warehouse Armoury equips your NPCs from the warehouse's stock. NPCs in its r
   - armour by armour and toughness, then enchantments, then durability left,
   - tools by speed, then enchantments, then durability left.
 - It does not hand out food. NPCs eat from their town hall or upkeep place.
-- When the warehouse has nothing an NPC lacks, the NPC waits ("Waiting: nothing in stock") for up to 1 minute, or until the warehouse gets new gear. See [[Commanding NPCs|Commanding-NPCs]].
+- When the warehouse has nothing an NPC lacks, the NPC waits ("Waiting: nothing in stock, N s") for up to 1 minute, or until the warehouse gets new gear. See [[Commanding NPCs|Commanding-NPCs]].
 
 ## What each class takes
 

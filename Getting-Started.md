@@ -7,7 +7,7 @@ This page takes you from nothing to a first working farm. In 2.0 nothing needs r
 The town hall feeds and houses the NPCs in its reach. Place it where your town will be.
 
 - **Recipe:** stone bricks in the four corners, a chest in the centre, logs left and right of it and below it. The top middle stays empty.
-- Its screen has a **Hall** tab (name, range and food stock), a **Scout** tab, an **NPCs** tab and a **Deaths** tab.
+- Its screen has four tabs, shown as icons only: **Hall** (name, range and food stock), **Deaths**, **Scout** and **NPCs**. Hover a tab to see its name.
 - The range starts at the server's `town_hall_max_range` (100 by default). Each conquest lets you set it 10 blocks higher, up to 300. See [[Conquest]].
 - Put food into its food stock. Rotten flesh doesn't count.
 
@@ -41,12 +41,14 @@ Fighters cost two gold. See [[NPCs]] for every class.
 ## 4. Your first worksite: a crop farm
 
 - **Recipe:** planks across the top row. A wooden gear, an iron hoe and a wooden gear across the middle. Plank, chest, plank across the bottom.
-- **A wooden gear** is made from four sticks in the corners and one plank in the centre.
+- **A Wooden Gear Set** is made from four sticks in the corners and one plank in the centre.
 - Place it, then put **seeds** in its Seeds slots. Bone meal is optional.
 - Its area starts at 5 x 4 blocks. Move and size it in the **Bounds** tab. Size upgrades make it larger.
 - A farmer with a hoe finds the farm by itself if it is within its town hall's range. You can also send it there with the command baton or a Work Pointer (see [[Commanding NPCs|Commanding-NPCs]]).
-- The farm needs energy to work. A worker at the block gives it energy, and so does power from a generator. Without either it says "Waiting for a worker".
+- The farm needs energy to work. A worker at the block gives it energy, and so does torque from a generator (see [[Torque Power|Torque-Power]]). Without either it says "Waiting for a worker".
 - Its harvest goes into its **Output** slots. Empty them yourself, with a hopper or with a courier. When they are full the farm stops and says "Output full".
+  - Hoppers, pipes and couriers reach the Output slots through the farm's **bottom** face. For a courier, set the routing order's side for the farm to **Down**. With the side Up it reaches the bone meal slots (on a tree farm, bone meal and shears), not the output.
+  - A courier puts items into a Warehouse Port set to In only or In and out, or into a Warehouse Interface for items on its list, not into a storage block. See [[Warehouse]].
 
 If the farm does nothing, the status line at the bottom of its screen says why. See [[Worksites#why-a-worksite-is-idle|Worksites]].
 

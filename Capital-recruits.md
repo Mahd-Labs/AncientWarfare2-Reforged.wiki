@@ -244,7 +244,7 @@ The whole cooldown is kept within 5 to 600 seconds. All six keys are used only w
 ## What your NPCs fight
 
 Your NPCs, recruits included, attack on sight the mobs on the built-in **hostile** list. It holds the vanilla monsters and those of many other mods.
-- In this beta the list also has the pillager, ravager, drowned, bogged, zoglin, piglin brute, hoglin, breeze and phantom.
+- In 2.0 the list also has the pillager, ravager, drowned, bogged, zoglin, piglin brute, hoglin, breeze and phantom.
 - The creeper, enderman, piglin and warden are left off on purpose: your NPCs leave them alone unless one hurts them or you.
 - Faction NPCs use the hostile list too, or the **friendly** list: villagers, golems and similar. Bandits, pirates, the undead and other evil factions use the friendly list and attack those.
 

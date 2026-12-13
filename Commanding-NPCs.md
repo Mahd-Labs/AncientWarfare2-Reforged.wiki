@@ -76,7 +76,7 @@ Each order is a paper with a dye on a plank (dye on top, paper in the middle, pl
 | Routing order | light grey | couriers: what they carry and where |
 | Trade order | green | traders: what they sell, where they walk, what they restock |
 
-- **To add a place:** hold the order, look at the block and press **Z**. The chat says "Position added".
+- **To add a place:** hold the order, look at the block and press **Z**. The chat says "Position added". For the upkeep order it says "Upkeep Point set."
 - **To open the order:** use it (right-click).
 - **To give it to an NPC:** put it in the matching order slot on the NPC's screen.
 
@@ -97,6 +97,9 @@ Each order is a paper with a dye on a plank (dye on top, paper in the middle, pl
 ### Routing order
 
 - A courier walks the points in order. At each point it puts items away or takes them.
+- **Side:** the face of the block the courier reaches it through. It starts as the face you looked at when you pressed Z. A worksite's Output is on its bottom face, so set **Down** to empty it. See [[Worksites]].
+- **Where it puts items:** into a Warehouse Port set to In only or In and out, or into a Warehouse Interface for items on its list, not into a storage block. See [[Warehouse]].
+- **Hints:** the screen's help line warns when the selected point is a Warehouse Port set to Out only on a point that puts items in, or a block face with no item slots. Mailboxes and worksites get no face warning.
 - **Put** actions: Put Any, Put Exact, Put Except, Put Ratio, Fill Upto, Fill Minimum.
 - **Take** actions: Take Any, Take Exact, Take Except, Take Ratio, Take Upto, Take Minimum.
 - **Wear** and **Tags** switches decide whether worn items and enchantments must match.

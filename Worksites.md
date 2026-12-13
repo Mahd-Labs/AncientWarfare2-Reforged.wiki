@@ -1,6 +1,6 @@
 # Worksites
 
-A worksite is a block that does one job over an area: farming, cutting trees, digging, crafting. It works when it has energy: a worker of the right job standing at it, or power from a generator.
+A worksite is a block that does one job over an area: farming, cutting trees, digging, crafting. It works when it has energy: a worker of the right job standing at it, or torque from a generator (see [[Torque Power|Torque-Power]]).
 
 ## The kinds
 
@@ -9,14 +9,14 @@ All farm-type worksites have the same recipe shape: planks across the top. A woo
 | Worksite | Middle item | Worker | What it does | Its slots |
 |---|---|---|---|---|
 | Crop farm | iron hoe | farmer | tills, plants and harvests crops | Seeds, Bone meal, Output |
-| Tree farm | iron axe | lumberjack | plants saplings and cuts trees | Saplings, Bone meal (saplings grow faster) or shears (it cuts the leaves too), Output |
+| Tree farm | iron axe | lumberjack | plants saplings and cuts trees | Saplings, Bone meal (saplings grow faster) or shears (each sheared leaf goes into the farm as a leaf block, no sapling from it), Output |
 | Fruit farm | apple | farmer | picks fruit (also cocoa beans and fruit from other mods) and plants what is in To plant | To plant, Output |
 | Animal farm | iron sword | farmer | breeds, milks, shears and culls animals | Feed (wheat, seeds, carrots, potato, beet), Tools (bucket: milk, shears: wool), Output |
 | Fish farm | fishing rod | farmer | catches fish or ink sacs from water in its area | Output |
 | Quarry | iron pickaxe | miner | digs its area down | Throw away, Output |
-| Auto crafting | crafting table (iron ingot below, chest above) | craftsman | crafts a set recipe from its input | recipe, input, output |
+| Auto Crafting Table | crafting table (iron ingot below, chest above) | craftsman | crafts a set recipe from its input | recipe, input, output |
 
-- **A wooden gear:** four sticks in the corners and one plank in the centre.
+- **A Wooden Gear Set:** four sticks in the corners and one plank in the centre.
 - **The worker needs its tool** in hand: a hoe for farms, an axe for the tree farm, a pickaxe for the quarry, a hammer for crafting.
 
 ## The worksite screen
@@ -30,10 +30,12 @@ Every worksite screen has tabs along the top:
 - **Sides:** which face of the block reaches which slots, for hoppers and pipes.
   - The faces are named Top, Bottom, Front, Back, Left and Right as seen from behind the block, each with the compass direction it points.
   - Worksites don't push items out by themselves: use a hopper, a pipe or a courier.
+  - By default every worksite gives its **Output** through its **bottom** face. Crop, tree and fruit farms take what they plant through the front. Crop, tree and fruit farms take bone meal through the top, and the tree farm takes shears there too. The animal farm takes feed through the front and tools through the top. The Auto Crafting Table gives its output through the bottom and takes input on every other face.
+  - A courier uses the side set for that point in its routing order. To empty a worksite, set it to **Down**.
 - **Bounds:** the area it works on.
 - **Extra tab** on three sites:
   - **Herd** (animal farm): how many grown pigs, sheep, cows and chickens it keeps: 0 to 64 with the buttons. Double-click the number to type more. It kills the rest of the grown ones, and the young stay.
-  - **Catch** (fish farm): fishing loot, ink sacs, or both. More water in its area means more catch.
+  - **Catch** (fish farm): fishing loot, ink sacs, or both. More water in its area means more catch. The fishing loot includes treasure with the original mod's odds. Items other mods add to the top-level fishing table are not rolled, only those added to the fish, junk and treasure tables.
   - **Depth** (quarry): how many blocks below the block it digs, down to the world bottom.
 
 ## Bounds
@@ -95,7 +97,7 @@ The status line at the bottom of its screen says what it is doing. Hover it for 
 When another mod's block, crop, animal or loot fails in its own code while a worksite works on it, the worksite does not crash. It leaves that thing alone for **1 minute**. If it keeps failing, for 2, then 4, then 5 minutes. A replaced block is worked on again at once. The rest of the area is worked as usual.
 - When the whole site has to pause ("Resting after an error"), it rests for the same times.
 
-- The status line says "Skipping <name>". Its tooltip names the mod.
+- The status line says "skipping <name>". Its tooltip names the mod.
 - The server log gets one line per kind of block, worded for that mod's bug tracker.
 
 ## Quarry throw-away slots

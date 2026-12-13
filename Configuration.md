@@ -36,7 +36,7 @@ In the game you can also open them: Game Menu → Mods → Ancient Warfare 2: Re
 | `ancientwarfare-npc-client.toml` | | `glance_overlay` | true | the look-at panel for your NPCs and worksites |
 | `ancientwarfare-npc-client.toml` | | `baton_pick_runs` | true | the command wheel's "On pick" switch: true = Apply and run, false = Apply |
 | `ancientwarfare-npc-client.toml` | | `classic_screens` | false | true draws the new screens (the NPC screen, warehouse, armoury and the rest) in the classic light, vanilla-like look, keeping their new layout and tabs |
-| `ancientwarfare-automation.toml` | Server Options | `fruit_farm_auto_detect_right_click` | true | the fruit farm also picks right-click fruit that is not in the tag |
+| `ancientwarfare-automation.toml` | `02_server_settings` | `fruit_farm_auto_detect_right_click` | true | the fruit farm also picks right-click fruit that is not in the tag |
 | `ancientwarfare-epicfight-server.toml` (only with Epic Fight installed) | | `npc_combat_animations` | false | Epic Fight combat animations for NPCs that fight in melee. Created and read only when Epic Fight is installed |
 
 - **Removed in 2.0:** `use_research_system` and `no_research_recipes` (no recipe needs research any more).

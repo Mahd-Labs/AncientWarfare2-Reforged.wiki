@@ -46,7 +46,8 @@ Each player has a **standing** with each faction:
 
 ### Faction traders
 
-- Faction traders sell from their faction's trade lists.
+- Faction traders sell the trades they came with: those of their structure, or of a template an operator picked in creative.
+- A trade that sells the research book or a quill is removed when the faction trader loads, also one set up by hand in creative.
 - Each trade can be made a few times and then **refills over time**. A sold-out trade says "Sold out. Refills in …".
 - Trades that name items from mods you don't have are left out.
 - A faction trader trades with one player at a time, and anyone else is told it is busy.

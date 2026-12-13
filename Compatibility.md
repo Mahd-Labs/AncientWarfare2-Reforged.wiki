@@ -1,17 +1,20 @@
 # Compatibility
 
-Ancient Warfare 2: Reforged needs only Minecraft 1.21.1 and NeoForge 21.1. Every mod below is optional.
+Ancient Warfare 2: Reforged needs only Minecraft 1.21.1 and NeoForge 21.1.122 or newer. On an older NeoForge the loader says a newer one is needed. Every mod below is optional.
 
 ## Teams: vanilla scoreboard teams
 
-- Players on the same vanilla scoreboard team count as teammates. They can open and command each other's NPCs and blocks.
+- Players on the same vanilla scoreboard team count as teammates. They can open and command each other's NPCs and blocks, except a private mailbox, which opens only for its owner and operators.
 - Set them up with the vanilla `/team` commands.
 
-## FTB Teams (new, untested)
+## FTB Teams
 
 - Members of the same FTB Teams party count as teammates. They don't attack each other's NPCs, can command them, and can use each other's armoury and port.
 - Two parties that have both added each other as allies are friends: their NPCs leave each other alone.
-- **This is new and hasn't been tried by real players in a multiplayer world yet.** If something about parties or allies doesn't work as described, please report it: https://github.com/Mahd-Labs/AncientWarfare2-Reforged/issues
+- Party members open each other's claimed chests, and a conquest by one counts for the party. An ally opens the other's chests. Leaving or joining a party takes effect at once. Party chests, party credit and claims hold after a restart. Find works for a party member.
+- Allies don't share conquest credit. Only the party does.
+- An ally can open your town hall and capital hall. Allies get no Find and see none of your NPCs in your town hall.
+- If something about parties or allies doesn't work as described, please report it: https://github.com/Mahd-Labs/AncientWarfare2-Reforged/issues
 
 ## Applied Energistics 2 and Refined Storage 2
 
@@ -38,7 +41,7 @@ Ancient Warfare 2: Reforged needs only Minecraft 1.21.1 and NeoForge 21.1. Every
 
 ## JEI
 
-- With JEI installed, the mod's recipes show in JEI, including those of the engineering station, auto crafting and the warehouse crafting table, with the "+" recipe transfer into them.
+- With JEI installed, the mod's recipes show in JEI, including those of the Engineering Bench, auto crafting and the warehouse crafting table, with the "+" recipe transfer into them.
 
 ## Jade, WTHIT and similar
 
@@ -54,16 +57,17 @@ Ancient Warfare 2: Reforged needs only Minecraft 1.21.1 and NeoForge 21.1. Every
 
 ## When another mod's code fails
 
-- Another mod's crop, block, animal or loot can't crash a worksite or an NPC. The worksite skips it for a while and its status line says "Skipping <name>". See [[Worksites|Worksites]].
+- Another mod's crop, block, animal or loot can't crash a worksite or an NPC. The worksite skips it for a while and its status line says "skipping <name>". See [[Worksites|Worksites]].
 - The same protection covers siege shots that break blocks, mod beds without the vanilla bed properties, and mod food with unusual food code.
 - The server log gets one line per kind, worded for that mod's bug tracker.
 
 ## Land claims and protection mods
 
-- When a claim refuses a worksite's block change, the worksite says "Blocked, maybe a land claim". Claim the area for the worksite's owner, or move the work area.
+- When a claim refuses a worksite's block change, the worksite says "blocked, maybe a land claim". Claim the area for the worksite's owner, or move the work area.
 
 ## Other mods with fixes
 
+- **Sodium and Iris:** the client crash near joined torque shafts is fixed for Sodium 0.8.13 and 0.8.15, also with Sodium, Iris and Entity Culling together.
 - **LambDynamicLights:** a client crash is fixed. Faction NPC ids now use underscores instead of dots. The 1.0 ids with dots (for example `ancientwarfare:faction.soldier.elite`) still work in worlds, spawners, configs and commands such as `/summon`. The 1.12 `ancientwarfarenpc:` ids are refused in commands.
 - **Inventory Profiles Next:** its sort key and buttons no longer move your items into an NPC's equipment or a worksite's slots. On this mod's screens it sorts only your own inventory, and its buttons sit beside the window.
   - This works through a hints file the mod writes into Inventory Profiles Next's config folder (`integrationHints/ancientwarfare.json`). If you edit that file, it is left as it is.
